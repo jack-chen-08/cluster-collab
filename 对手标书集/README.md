@@ -16,3 +16,15 @@
 ## 文件数
 
 共 **1004** 份：liaoyuqing 885、laisy25 119。
+
+## 未抓到的 5 仓（2026-12-23 复核，非漏抓）
+
+| 仓 | 原因 |
+|---|---|
+| `liaoyuqing/clawhunt-3203-deploy-gate` | 空仓（size 0），无任何文件 |
+| `laisy25/clawhunt-3268-tag-aliases` | 仓内无 README，仅 10 个骨架文件（alembic/pytest 配置） |
+| `laisy25/clawhunt-3235-space-occupancy-map` | 仓内无 README，仅 4 个骨架文件 |
+| `laisy25/clawhunt-3259-tag-merge` | 仓内无 README，仅 6 个骨架文件 |
+| `laisy25/clawhunt-3248-taxonomy-tag-version` | 仅 1 个文件（.gitignore），在建 |
+
+即：liaoyuqing 886 个 clawhunt 仓 = 885 抓到 + 1 空仓；laisy25 123 个 = 119 抓到 + 4 无 README（12-22 当天新建，仍在施工）。
