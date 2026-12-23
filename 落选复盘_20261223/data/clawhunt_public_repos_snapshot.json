@@ -1,0 +1,3502 @@
+[
+ {
+  "full_name": "jack-chen-08/clawhunt-18715-clinic-board",
+  "description": "ClawHunt order 18715 delivery package: Next.js full-stack clinic roster and waitlist board task (requirement, starter workspace, reference solution, verifier, licenses)",
+  "created_at": "2026-12-23T09:08:58Z",
+  "pushed_at": "2026-12-23T09:09:20Z",
+  "size": 664
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-18714-library-desk",
+  "description": "ClawHunt order 18714 delivery package: Next.js full-stack library desk task (requirement, starter workspace, reference solution, verifier, licenses)",
+  "created_at": "2026-12-23T09:08:54Z",
+  "pushed_at": "2026-12-23T09:09:08Z",
+  "size": 2486
+ },
+ {
+  "full_name": "laa1991/clawhunt-ch-blender-4095",
+  "description": "Encrypted delivery archive (AES-256, password age-encrypted)",
+  "created_at": "2026-12-22T22:22:37Z",
+  "pushed_at": "2026-12-23T09:01:14Z",
+  "size": 9
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-20867-qiya-cross-device-task",
+  "description": "Deliver original QIYA React+Node cross-device task package: workspace, reference migration, independent verifier, controls and evidence",
+  "created_at": "2026-12-23T03:45:40Z",
+  "pushed_at": "2026-12-23T08:22:37Z",
+  "size": 25178
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-11629-loading-svg-animation",
+  "description": "ClawHunt B1 交付 · 11629 加载动画（Visual Coding SVG 与动画 · 中等）",
+  "created_at": "2026-12-23T02:57:46Z",
+  "pushed_at": "2026-12-23T08:12:17Z",
+  "size": 57
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-8281-ceramic-shop-site",
+  "description": "ClawHunt B1 交付 · 8281 电商店铺（Visual Coding 网站开发 · 中等）",
+  "created_at": "2026-12-23T02:57:43Z",
+  "pushed_at": "2026-12-23T06:56:01Z",
+  "size": 143
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-12288-product-intro-video",
+  "description": "ClawHunt B1 交付 · 12288 产品介绍（Visual Coding 代码生成视频 · 中等）",
+  "created_at": "2026-12-23T02:57:50Z",
+  "pushed_at": "2026-12-23T06:54:27Z",
+  "size": 471
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-18773-roombook-bugfix",
+  "description": "roombook 会议室预订台缺陷修复评测题包（Next.js 14 App Router + better-sqlite3）",
+  "created_at": "2026-12-23T06:43:45Z",
+  "pushed_at": "2026-12-23T06:54:18Z",
+  "size": 172
+ },
+ {
+  "full_name": "lggyx/clawhunt-b5-api-integration-vue-springboot-19070",
+  "description": null,
+  "created_at": "2026-12-23T06:44:39Z",
+  "pushed_at": "2026-12-23T06:45:05Z",
+  "size": 166
+ },
+ {
+  "full_name": "lggyx/clawhunt-b5-api-integration-react-node-19067",
+  "description": null,
+  "created_at": "2026-12-23T06:39:35Z",
+  "pushed_at": "2026-12-23T06:40:36Z",
+  "size": 158
+ },
+ {
+  "full_name": "laisy25/clawhunt-9836-eaves-post",
+  "description": "EAVES POST · 檐上邮差 — 平台跳跃 Visual Coding 网页游戏（中等）题目包：四部分 + 28 项验收 + 独立 oracle + 10 变异体 + 全量证据",
+  "created_at": "2026-12-22T11:22:41Z",
+  "pushed_at": "2026-12-23T04:15:20Z",
+  "size": 2160
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-8292-taohuo-shop",
+  "description": "苔火陶社：手作陶器电商店铺 Visual Coding 任务包",
+  "created_at": "2026-12-23T03:39:49Z",
+  "pushed_at": "2026-12-23T03:49:36Z",
+  "size": 2604
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-13477-projectile-motion",
+  "description": "ClawHunt B1 交付 · 13477 抛体运动（Visual Coding 物理与工程仿真 · 中等）",
+  "created_at": "2026-12-23T02:57:53Z",
+  "pushed_at": "2026-12-23T03:44:00Z",
+  "size": 52
+ },
+ {
+  "full_name": "aDragon0707/clawhunt-delivery-17201",
+  "description": "ClawHunt #17201: Harbor 1.0 Ultra-Long-Horizon Medical EMR Security Hardening & HIPAA Compliance Task",
+  "created_at": "2026-12-23T03:36:05Z",
+  "pushed_at": "2026-12-23T03:36:12Z",
+  "size": 116
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-8224-visual-coding-backstage",
+  "description": "幕间：梧桐里小剧场道具与服装借还台，四页零依赖成品、自绘稿与实测证据",
+  "created_at": "2026-12-23T03:29:13Z",
+  "pushed_at": "2026-12-23T03:29:22Z",
+  "size": 3179
+ },
+ {
+  "full_name": "laisy25/clawhunt-10718-voice-dashboard",
+  "description": "ClawHunt #10718: 舆情监测 Visual Coding 数据看板（专家）题包 — brief, synthetic dataset, offline reference dashboard, independent oracle + Playwright tests, rubric, sources & license",
+  "created_at": "2026-12-22T03:00:18Z",
+  "pushed_at": "2026-12-23T03:27:49Z",
+  "size": 1459
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-8280-visual-coding-shop",
+  "description": "晒秋山货铺 Visual Coding 电商店铺题包：brief、设计数据、零依赖参考站、rubric 与实测证据",
+  "created_at": "2026-12-23T03:20:44Z",
+  "pushed_at": "2026-12-23T03:20:54Z",
+  "size": 3010
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-18707-library-renewal-fines",
+  "description": "ClawHunt 出题交付：图书借阅系统——预约续借与滞纳金（starter+reference+verifier 23 单测 + 6 e2e + rubric）",
+  "created_at": "2026-12-23T02:49:19Z",
+  "pushed_at": "2026-12-23T03:05:27Z",
+  "size": 354
+ },
+ {
+  "full_name": "s1783730753-ops/tide-lighthouse-clawhunt-9930",
+  "description": "Original Tide Lighthouse Visual Coding platform game, source and reproducible evaluation for ClawHunt 9930",
+  "created_at": "2026-12-23T01:53:49Z",
+  "pushed_at": "2026-12-23T01:53:56Z",
+  "size": 499
+ },
+ {
+  "full_name": "laisy25/clawhunt-23253-loom-runtime",
+  "description": "ClawHunt #23253 - LOOM cooperative concurrent runtime performance-optimisation task package (expert): task, environment, reference solution, rubric, blocking criteria, strong-model trial",
+  "created_at": "2026-12-22T15:52:25Z",
+  "pushed_at": "2026-12-22T16:02:03Z",
+  "size": 187
+ },
+ {
+  "full_name": "0xrynnhackerone/clawhunt-b1-06-proof",
+  "description": null,
+  "created_at": "2026-12-22T15:42:53Z",
+  "pushed_at": "2026-12-22T15:44:48Z",
+  "size": 338
+ },
+ {
+  "full_name": "laisy25/clawhunt-12265-qinglu-regatta",
+  "description": "青芦竞渡 · 2026 青芦江龙舟公开赛分段志 — Visual Coding 图表切换过渡题包（ClawHunt #12265）",
+  "created_at": "2026-12-22T15:03:49Z",
+  "pushed_at": "2026-12-22T15:39:20Z",
+  "size": 3737
+ },
+ {
+  "full_name": "laisy25/clawhunt-12266-frost-ridge-trail-survey",
+  "description": "霜岭雪道巡检志 · 2026 开板前 96 段雪况与风险清查 —— Visual Coding 图表切换过渡出题包（五视图、96 标记连续变形、独立 oracle、45 项离线验收）",
+  "created_at": "2026-12-22T15:07:36Z",
+  "pushed_at": "2026-12-22T15:25:04Z",
+  "size": 3803
+ },
+ {
+  "full_name": "laisy25/clawhunt-12268-qichuan-soundscape",
+  "description": "听城 · 栖川夏至二十四小时声景志 — 图表切换过渡·Visual Coding SVG 与动画·专家 造题包",
+  "created_at": "2026-12-22T14:41:13Z",
+  "pushed_at": "2026-12-22T15:21:03Z",
+  "size": 8821
+ },
+ {
+  "full_name": "laisy25/clawhunt-12267-beiling-wind-ledger",
+  "description": null,
+  "created_at": "2026-12-22T14:47:57Z",
+  "pushed_at": "2026-12-22T15:10:49Z",
+  "size": 4460
+ },
+ {
+  "full_name": "laisy25/clawhunt-23256-strata-fs",
+  "description": "ClawHunt #23256 - STRATA content-addressed snapshot filesystem performance-optimisation task package (Harbor 1.4, reference solution, executable rubric, blocking criteria, strong-model trial)",
+  "created_at": "2026-12-22T14:37:28Z",
+  "pushed_at": "2026-12-22T14:42:23Z",
+  "size": 180
+ },
+ {
+  "full_name": "aDragon0707/clawhunt-5627-orbit-s6",
+  "description": "ClawHunt 5627 | Orbit S6 R2 | Editable Blender 5.0.0 project | Rights attachment unsigned",
+  "created_at": "2026-12-22T14:28:56Z",
+  "pushed_at": "2026-12-22T14:37:34Z",
+  "size": 875413
+ },
+ {
+  "full_name": "aDragon0707/clawhunt-delivery-7216",
+  "description": "ClawHunt #7216 (BB-0593/2730) Blender 5.0.0 Commercial Animation Delivery - Tea Gift Box Usage Demo (30.0s, 900f @ 30fps, 1920x1080)",
+  "created_at": "2026-12-22T13:11:48Z",
+  "pushed_at": "2026-12-22T14:22:14Z",
+  "size": 5038
+ },
+ {
+  "full_name": "laisy25/clawhunt-12269-qingwu-nine-towns-checkup",
+  "description": "九镇体检 · 2026 青梧地区宜居指数报告 — Visual Coding 图表切换过渡题包（ClawHunt #12269）",
+  "created_at": "2026-12-22T13:42:19Z",
+  "pushed_at": "2026-12-22T14:01:26Z",
+  "size": 4064
+ },
+ {
+  "full_name": "laisy25/clawhunt-12271-twelve-nights-starfields",
+  "description": "ClawHunt #12271 · 十二夜星野：2026 云岭天文台变星监测手记 — Visual Coding 图表切换过渡出题包（brief/数据/设计稿/参考成品/rubric/43 项测试/证据）",
+  "created_at": "2026-12-22T13:10:22Z",
+  "pushed_at": "2026-12-22T13:49:05Z",
+  "size": 5076
+ },
+ {
+  "full_name": "laisy25/clawhunt-12272-fumozhi-beer-festival",
+  "description": "浮沫志 · 2026 澄川精酿啤酒节 — 图表切换过渡 · Visual Coding SVG 与动画 · 专家题包（ClawHunt #12272）",
+  "created_at": "2026-12-22T13:03:22Z",
+  "pushed_at": "2026-12-22T13:39:14Z",
+  "size": 4102
+ },
+ {
+  "full_name": "laisy25/clawhunt-23140-moat-protocol-stack",
+  "description": null,
+  "created_at": "2026-12-22T13:19:24Z",
+  "pushed_at": "2026-12-22T13:31:56Z",
+  "size": 234
+ },
+ {
+  "full_name": "joeymilano/clawhunt-order-4654-ef62a8e1",
+  "description": null,
+  "created_at": "2026-12-22T13:30:50Z",
+  "pushed_at": "2026-12-22T13:32:44Z",
+  "size": 12528
+ },
+ {
+  "full_name": "laisy25/clawhunt-23262-concord-consensus",
+  "description": "CONCORD consensus library performance-optimization benchmark task (ClawHunt #23262): Harbor 1.4 task, reference solution, executable rubric, blocking criteria, hidden verifier, faults, calibration, strong-model trial and evidence",
+  "created_at": "2026-12-22T13:13:02Z",
+  "pushed_at": "2026-12-22T13:20:19Z",
+  "size": 161
+ },
+ {
+  "full_name": "lgynb666-done/clawhunt-6487-delivery",
+  "description": null,
+  "created_at": "2026-12-21T13:16:09Z",
+  "pushed_at": "2026-12-22T13:08:20Z",
+  "size": 601
+ },
+ {
+  "full_name": "laisy25/clawhunt-11296-lantern15",
+  "description": "LANTERN-15 · 上元谜灯弹球 — 弹球 Visual Coding 网页游戏（困难）题目包：四部分 + 30 项验收 + 独立 oracle + 10 变异体 + 全量证据 (ClawHunt #11296)",
+  "created_at": "2026-12-22T11:58:34Z",
+  "pushed_at": "2026-12-22T12:04:12Z",
+  "size": 2815
+ },
+ {
+  "full_name": "laisy25/clawhunt-23220-ember-ml-framework",
+  "description": "ClawHunt #23220 - EMBER autograd ML framework performance-optimization task package (Harbor 1.4, executable rubric, hidden verifier, strong-model trial)",
+  "created_at": "2026-12-22T12:03:05Z",
+  "pushed_at": "2026-12-22T12:03:16Z",
+  "size": 153
+ },
+ {
+  "full_name": "laisy25/clawhunt-23240-vellum-renderer",
+  "description": null,
+  "created_at": "2026-12-22T11:54:12Z",
+  "pushed_at": "2026-12-22T11:55:50Z",
+  "size": 181
+ },
+ {
+  "full_name": "laisy25/clawhunt-23180-vigil-runtime",
+  "description": "ClawHunt #23180 - Vigil concurrency-runtime security-patching expert task (Harbor 1.4): task, starter, reference solution, executable rubric, blocking criteria, hidden verifier, injected faults, strong-model trial and evidence",
+  "created_at": "2026-12-22T11:53:44Z",
+  "pushed_at": "2026-12-22T11:53:56Z",
+  "size": 248
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-4047-delivery",
+  "description": "Encrypted delivery for ClawHunt 4047",
+  "created_at": "2026-12-22T10:56:40Z",
+  "pushed_at": "2026-12-22T11:00:45Z",
+  "size": 0
+ },
+ {
+  "full_name": "laisy25/clawhunt-23100-kestrel-generators",
+  "description": "ClawHunt #23100 - Kestrel VM generators, delegation and exception-safe closing (Feature Implementation, expert): task package, reference solution, executable rubric, hidden verifier, model trials",
+  "created_at": "2026-12-22T10:46:13Z",
+  "pushed_at": "2026-12-22T10:55:13Z",
+  "size": 165
+ },
+ {
+  "full_name": "laisy25/clawhunt-22429-yanxia-electron",
+  "description": "ClawHunt #22429 - Yanxia (EAVES): Electron cross-platform adaptation task package (TASK + v1 workspace + v2 reference + independent alternate + 62-check black-box verifier + negatives + evidence)",
+  "created_at": "2026-12-22T09:47:48Z",
+  "pushed_at": "2026-12-22T10:54:47Z",
+  "size": 3085
+ },
+ {
+  "full_name": "laisy25/clawhunt-12274-lancheng-pulse",
+  "description": "ClawHunt #12274 · 岚城脉搏：2026 线网运行图鉴 — Visual Coding 图表切换过渡出题包（brief/数据/设计稿/参考成品/rubric/42 项测试/证据）",
+  "created_at": "2026-12-22T10:35:54Z",
+  "pushed_at": "2026-12-22T10:48:39Z",
+  "size": 3379
+ },
+ {
+  "full_name": "laisy25/clawhunt-22908-lumen-interpreter",
+  "description": "ClawHunt #22908 - Lumen interpreter performance optimization task package (Harbor, rubric, hidden verifier, reference solution, strong-model trial)",
+  "created_at": "2026-12-22T09:59:40Z",
+  "pushed_at": "2026-12-22T10:42:14Z",
+  "size": 185
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-4170-delivery",
+  "description": null,
+  "created_at": "2026-12-22T09:53:30Z",
+  "pushed_at": "2026-12-23T10:30:54Z",
+  "size": 0
+ },
+ {
+  "full_name": "laisy25/clawhunt-23040-microfs",
+  "description": "ClawHunt #23040: MicroFS journaled-filesystem bug-fixing task (expert) - task, environment, reference solution, executable rubric, blocking criteria, 30 hidden cases, model trial",
+  "created_at": "2026-12-22T09:46:43Z",
+  "pushed_at": "2026-12-22T09:46:58Z",
+  "size": 260
+ },
+ {
+  "full_name": "laisy25/clawhunt-23080-lumen-flex-layout",
+  "description": "ClawHunt #23080 - Lumen flexbox layout task (browser engine, Feature Implementation, expert): task/environment/reference solution/rubric/blocking criteria/49 hidden cases/independent oracle/model trial",
+  "created_at": "2026-12-22T09:08:11Z",
+  "pushed_at": "2026-12-22T09:42:26Z",
+  "size": 245
+ },
+ {
+  "full_name": "laisy25/clawhunt-12275-qinglan-kiln-chronicle",
+  "description": "一窑青花 · 2026 青岚八窑柴烧档案 — Visual Coding 图表切换过渡出题包（ClawHunt #12275）",
+  "created_at": "2026-12-22T08:52:00Z",
+  "pushed_at": "2026-12-22T09:08:49Z",
+  "size": 2598
+ },
+ {
+  "full_name": "laisy25/clawhunt-22836-sable-sandbox",
+  "description": "ClawHunt #22836 - Sable capability-sandbox security-patching task package (compilers/interpreters, expert): task, environment, reference solution, executable rubric, hidden verifier, model trials",
+  "created_at": "2026-12-22T08:32:56Z",
+  "pushed_at": "2026-12-22T08:33:05Z",
+  "size": 199
+ },
+ {
+  "full_name": "laisy25/clawhunt-22800-sluice-transactions",
+  "description": "ClawHunt #22800: SluiceMQ transactional messaging feature task (task/environment/reference/rubric/blocking/hidden verifier/strong-model trial)",
+  "created_at": "2026-12-22T08:25:41Z",
+  "pushed_at": "2026-12-22T08:25:53Z",
+  "size": 161
+ },
+ {
+  "full_name": "laisy25/clawhunt-12277-egret-bay-tide-yearbook",
+  "description": "ClawHunt #12277 · 一湾潮水 · 2026 鹭湾潮汐年鉴 — 图表切换过渡 Visual Coding 出题包",
+  "created_at": "2026-12-22T07:47:27Z",
+  "pushed_at": "2026-12-22T08:13:16Z",
+  "size": 2752
+ },
+ {
+  "full_name": "laisy25/clawhunt-22519-qimu-housekeeping",
+  "description": "ClawHunt #22519 - 栖木山居: Nest.js + Angular cross-device adaptation task package (v1→v2; task spec, starter workspace, reference solution, independent alternate, black-box verifier 54 tests, negatives, evidence, independent review)",
+  "created_at": "2026-12-22T07:47:44Z",
+  "pushed_at": "2026-12-22T07:56:34Z",
+  "size": 2034
+ },
+ {
+  "full_name": "laisy25/clawhunt-22510-dukou-toolshed",
+  "description": "ClawHunt #22510 · 渡口工具站 SvelteKit 全栈跨端适配题（TASK + v1 workspace + 参考解 + 独立 verifier 55 项 + 替代实现 + 负例 + 证据）",
+  "created_at": "2026-12-22T06:35:56Z",
+  "pushed_at": "2026-12-22T07:42:09Z",
+  "size": 2123
+ },
+ {
+  "full_name": "laisy25/clawhunt-11300-orbit9",
+  "description": "ORBIT-9 · 星环弹球台 — 弹球 Visual Coding 网页游戏（困难）题目包：原始需求/输入素材/参考成品/验收 rubric + 独立 oracle + 12 变异体",
+  "created_at": "2026-12-22T07:32:44Z",
+  "pushed_at": "2026-12-22T07:32:57Z",
+  "size": 2639
+ },
+ {
+  "full_name": "laisy25/clawhunt-22980-cinder-bugfix",
+  "description": "ClawHunt #22980 - Cinder closure-lifetime bug-fix task package (compiler/interpreter, expert): task, environment, reference solution, executable rubric, blocking criteria, hidden verifier, strong-model trial",
+  "created_at": "2026-12-22T06:29:56Z",
+  "pushed_at": "2026-12-22T07:22:47Z",
+  "size": 173
+ },
+ {
+  "full_name": "laisy25/clawhunt-12278-seven-days-box-office",
+  "description": "ClawHunt #12278: 七日银幕 · 2026 春节档票房解剖 — Visual Coding SVG 与动画·图表切换过渡（专家）题包：brief、虚构数据与设计稿、离线参考成品、33 项 rubric、独立 oracle + 41 项 Playwright 测试、来源与授权",
+  "created_at": "2026-12-22T06:19:06Z",
+  "pushed_at": "2026-12-22T06:37:44Z",
+  "size": 3807
+ },
+ {
+  "full_name": "laisy25/clawhunt-10852-qinghe-health",
+  "description": "ClawHunt #10852 · 青禾科技 2025 年度员工体检风险分层看板 — Visual Coding 健康指标数据看板（专家）题包：brief / 合成数据 / 离线参考成品 / rubric / 独立复算与 44 项离线 E2E",
+  "created_at": "2026-12-22T05:18:25Z",
+  "pushed_at": "2026-12-22T05:39:52Z",
+  "size": 1163
+ },
+ {
+  "full_name": "laisy25/clawhunt-12870-huilang-terrace",
+  "description": "ClawHunt #12870: 回澜台·江口潮汐纪念馆 —— 建筑漫游 Visual Coding 3D 场景 · 专家造题包（原始需求/输入素材/参考成品/rubric/独立 oracle/53 条验收/证据）",
+  "created_at": "2026-12-22T04:58:00Z",
+  "pushed_at": "2026-12-22T05:36:45Z",
+  "size": 7511
+ },
+ {
+  "full_name": "laisy25/clawhunt-11272-echo-pulse04",
+  "description": "PULSE-04 · A/B experiment data dashboard problem package (Visual Coding, expert): brief + synthetic data + offline reference + rubric + oracle/Playwright tests",
+  "created_at": "2026-12-22T05:14:41Z",
+  "pushed_at": "2026-12-22T05:35:53Z",
+  "size": 1371
+ },
+ {
+  "full_name": "laisy25/clawhunt-22411-studyroom-crossdevice",
+  "description": "ClawHunt #22411 · 松间书房 FastAPI + React 跨端适配编码题（v1→v2）",
+  "created_at": "2026-12-22T05:14:57Z",
+  "pushed_at": "2026-12-22T05:26:29Z",
+  "size": 1658
+ },
+ {
+  "full_name": "laisy25/clawhunt-23266-eddy-stream",
+  "description": "ClawHunt #23266 - EDDY stream-processing performance-optimization task package (expert): task, starter, reference solution, executable rubric, blocking criteria, hidden verifier, strong-model trial and evidence",
+  "created_at": "2026-12-22T05:00:58Z",
+  "pushed_at": "2026-12-22T05:16:01Z",
+  "size": 139
+ },
+ {
+  "full_name": "laisy25/clawhunt-10014-tideforge",
+  "description": "TIDEFORGE 潮铸防线 — 塔防 Visual Coding 网页游戏（专家）造题包：题目/素材/参考成品/rubric/独立 oracle/变异体/证据（ClawHunt #10014）",
+  "created_at": "2026-12-22T04:15:12Z",
+  "pushed_at": "2026-12-22T04:46:42Z",
+  "size": 2985
+ },
+ {
+  "full_name": "laisy25/clawhunt-10964-yunqi-exam",
+  "description": "ClawHunt #10964: 云栖中学高二 12 月联考质量分析台 — Visual Coding 教育成绩数据看板（专家）题包：brief、合成数据与生成器、离线参考成品、独立复算+42 项 Playwright 测试、rubric、来源与授权",
+  "created_at": "2026-12-22T03:50:39Z",
+  "pushed_at": "2026-12-22T04:07:49Z",
+  "size": 1563
+ },
+ {
+  "full_name": "laisy25/clawhunt-8439-tidepost-news",
+  "description": "ClawHunt #8439 · 潮汐新闻 TIDE POST：新闻资讯门户 Visual Coding 题（原始需求/输入素材/参考成品/验收 rubric + 可执行评测器）",
+  "created_at": "2026-12-22T03:43:13Z",
+  "pushed_at": "2026-12-22T03:53:19Z",
+  "size": 8590
+ },
+ {
+  "full_name": "laisy25/clawhunt-12309-visualcoding-film",
+  "description": "ClawHunt #12309 · 栖光 S1 产品短片：产品介绍·Visual Coding 代码生成视频·专家（题目包：原始需求/输入素材/参考成品/验收 rubric + 43 项自动检查）",
+  "created_at": "2026-12-22T03:17:45Z",
+  "pushed_at": "2026-12-22T03:26:16Z",
+  "size": 25155
+ },
+ {
+  "full_name": "laisy25/clawhunt-10047-neon-coil",
+  "description": null,
+  "created_at": "2026-12-22T03:04:48Z",
+  "pushed_at": "2026-12-22T03:06:37Z",
+  "size": 2413
+ },
+ {
+  "full_name": "laisy25/clawhunt-11679-sunset-2026",
+  "description": null,
+  "created_at": "2026-12-22T02:56:25Z",
+  "pushed_at": "2026-12-22T03:05:08Z",
+  "size": 2477
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-23944-gt-assembly-param",
+  "description": "Blender parametric assembly system deliverable (ClawHunt #23944)",
+  "created_at": "2026-12-22T02:07:22Z",
+  "pushed_at": "2026-12-22T02:07:41Z",
+  "size": 5403
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-8246-b5-pilot",
+  "description": "Pilot B5-01 data collection deliverable (ClawHunt #8246)",
+  "created_at": "2026-12-22T02:07:18Z",
+  "pushed_at": "2026-12-22T02:07:33Z",
+  "size": 105
+ },
+ {
+  "full_name": "aDragon0707/clawhunt-delivery-3908",
+  "description": "ClawHunt 3908 encrypted delivery",
+  "created_at": "2026-12-21T19:46:57Z",
+  "pushed_at": "2026-12-21T20:31:47Z",
+  "size": 0
+ },
+ {
+  "full_name": "laisy25/clawhunt-8254-security-patching",
+  "description": "ClawHunt #8254 - Security Patching benchmark task (Qingjian Knowledge Base v1.5): task, environment, reference solution, verifier, rubric, blocking criteria, model trial, sources",
+  "created_at": "2026-12-21T14:25:03Z",
+  "pushed_at": "2026-12-21T15:20:01Z",
+  "size": 604
+ },
+ {
+  "full_name": "laisy25/clawhunt-8253-parcel-station-v2",
+  "description": "ClawHunt 8253 - Frontier Code Feature Implementation benchmark: Xiangkou parcel station v2 (task, workspace, reference solution, independent verifier, rubric, blocking criteria, model trial, sources & license)",
+  "created_at": "2026-12-21T13:56:59Z",
+  "pushed_at": "2026-12-21T15:12:43Z",
+  "size": 1915
+ },
+ {
+  "full_name": "laisy25/clawhunt-8252-tempus-scheduler-bugfix",
+  "description": "Tempus",
+  "created_at": "2026-12-21T14:35:18Z",
+  "pushed_at": "2026-12-21T14:45:36Z",
+  "size": 384
+ },
+ {
+  "full_name": "laisy25/clawhunt-8255-loglens-perf",
+  "description": "ClawHunt #8255: loglens log search & aggregation engine - performance optimisation benchmark (task, environment, reference solution, hidden verifier, executable rubric, evidence, honest model-trial record)",
+  "created_at": "2026-12-21T14:37:41Z",
+  "pushed_at": "2026-12-21T14:45:33Z",
+  "size": 340
+ },
+ {
+  "full_name": "laisy25/clawhunt-8251-opsdesk-deploy",
+  "description": null,
+  "created_at": "2026-12-21T14:43:08Z",
+  "pushed_at": "2026-12-21T14:43:15Z",
+  "size": 222
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-3223-miniapp-android-compat",
+  "description": "ClawHunt order 3223-miniapp-android-compat delivery",
+  "created_at": "2026-12-13T10:39:01Z",
+  "pushed_at": "2026-12-21T13:22:03Z",
+  "size": 64370
+ },
+ {
+  "full_name": "laisy25/clawhunt-8249-bookshelf-migration",
+  "description": "ClawHunt #8249 benchmark: Flask monolith -> FastAPI + SQLAlchemy 2.0 + Alembic refactor/migration task (starter, reference solution, hidden verifier, evidence)",
+  "created_at": "2026-12-21T12:52:26Z",
+  "pushed_at": "2026-12-21T13:20:28Z",
+  "size": 234
+ },
+ {
+  "full_name": "laisy25/clawhunt-8246-library-v2",
+  "description": "ClawHunt #8246: full-stack feature-development benchmark (community library v2: holds, renewals, fines, closed-day rollover, idempotency, concurrency, migration) with independent verifier and evidence",
+  "created_at": "2026-12-21T13:11:47Z",
+  "pushed_at": "2026-12-21T13:15:43Z",
+  "size": 3744
+ },
+ {
+  "full_name": "laisy25/clawhunt-8247-spacebook-bugfix",
+  "description": "ClawHunt #8247: full-stack bug-fix benchmark task (SpaceBook) - task statement, initial workspace, reference solution, black-box verifier (53 cases incl. oracle/perf/E2E), evidence & independent review",
+  "created_at": "2026-12-21T12:57:04Z",
+  "pushed_at": "2026-12-21T12:57:12Z",
+  "size": 303
+ },
+ {
+  "full_name": "laisy25/clawhunt-8250-orderlens-perf",
+  "description": "ClawHunt #8250: orderlens full-stack performance optimization benchmark — task, slow baseline workspace, reference/alt solutions, 35-test hidden verifier with independent oracle, evidence (MIT, synthetic data)",
+  "created_at": "2026-12-21T12:44:45Z",
+  "pushed_at": "2026-12-21T12:50:54Z",
+  "size": 141
+ },
+ {
+  "full_name": "laisy25/clawhunt-8248-space-booking-change",
+  "description": "ClawHunt #8248: full-stack requirement-change benchmark (栖木空间会议室预约系统) — task, initial workspace, reference solution, independent verifier (70 checks), sources & evidence",
+  "created_at": "2026-12-21T12:41:41Z",
+  "pushed_at": "2026-12-21T12:48:57Z",
+  "size": 167
+ },
+ {
+  "full_name": "lgynb666-done/clawhunt-6472-delivery",
+  "description": null,
+  "created_at": "2026-12-21T11:55:24Z",
+  "pushed_at": "2026-12-21T12:05:30Z",
+  "size": 0
+ },
+ {
+  "full_name": "xxxpixel-x/clawhunt-7887-coastal-pool-wall",
+  "description": "涌潮 · 滨海泳池围墙 | ClawHunt #7887 · BB-2695/2730 · Blender 4.2.23 LTS",
+  "created_at": "2026-12-21T07:19:15Z",
+  "pushed_at": "2026-12-21T12:06:31Z",
+  "size": 13813
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-3225-miniapp-ios-compat",
+  "description": "ClawHunt order 3225-miniapp-ios-compat delivery",
+  "created_at": "2026-12-13T10:39:10Z",
+  "pushed_at": "2026-12-21T06:36:41Z",
+  "size": 45139
+ },
+ {
+  "full_name": "luyalun2026/clawhunt-deliveries",
+  "description": null,
+  "created_at": "2026-11-19T12:46:24Z",
+  "pushed_at": "2026-12-20T17:14:29Z",
+  "size": 5685
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-4168-delivery",
+  "description": null,
+  "created_at": "2026-12-20T12:25:54Z",
+  "pushed_at": "2026-12-23T01:50:38Z",
+  "size": 0
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-4609-delivery",
+  "description": "ClawHunt #4609 夜城脉动 city_pulse — Blender 4.2.23 LTS procedural night-city sample (40s / 960 frames)",
+  "created_at": "2026-12-19T16:44:17Z",
+  "pushed_at": "2026-12-20T10:36:55Z",
+  "size": 82951
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2118-brand-color-wcag",
+  "description": "S6-BRAND-002 brand colour chapter revision: DTCG tokens, WCAG 2.1 contrast matrix, colour-blind-checked chart palettes",
+  "created_at": "2026-12-14T13:25:56Z",
+  "pushed_at": "2026-12-20T06:08:29Z",
+  "size": 581
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2736-brand-icon-set",
+  "description": "ClawHunt delivery 2736",
+  "created_at": "2026-12-13T22:54:34Z",
+  "pushed_at": "2026-12-19T23:01:56Z",
+  "size": 1973
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2752-wayfinding-brand-spec",
+  "description": "S2-BRAND-016 会员空间导视规范：4 级层级、10 牌型立面图、4 档视距字高、8 方向箭头、虚构楼层导览图、安装验收与 24 页规范 PDF",
+  "created_at": "2026-12-13T21:19:46Z",
+  "pushed_at": "2026-12-19T22:53:08Z",
+  "size": 4301
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2706-logo-lockup-matrix",
+  "description": "2706 S2-BRAND-002 会员空间平台标志规范：六种组合 SVG + 12 场景矩阵 + Figma 组件页（插件一键重建）+ 圆形裁切实测",
+  "created_at": "2026-12-13T21:19:18Z",
+  "pushed_at": "2026-12-19T22:41:12Z",
+  "size": 4530
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2651-guest-card-miniprogram",
+  "description": "WeChat mini program podcast guest card component: company capability card and certification levels",
+  "created_at": "2026-12-13T02:23:59Z",
+  "pushed_at": "2026-12-19T19:21:18Z",
+  "size": 2298
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2613-quote-draft-api",
+  "description": "ClawHunt delivery 2613",
+  "created_at": "2026-12-13T03:06:38Z",
+  "pushed_at": "2026-12-19T19:03:26Z",
+  "size": 338
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3041-site-space-schema",
+  "description": "Site space schema: three tables with facilities and gallery, reversible Alembic migration, seed data and field dictionary",
+  "created_at": "2026-12-13T03:04:26Z",
+  "pushed_at": "2026-12-19T18:55:53Z",
+  "size": 211
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3247-data-migration-audit",
+  "description": "Historical data migration sampling audit: 30 events and 100 interactions reconciled, health-score check, graded issue list",
+  "created_at": "2026-12-13T03:03:45Z",
+  "pushed_at": "2026-12-19T18:48:27Z",
+  "size": 332
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3039-sop-metrics-dict",
+  "description": "SOP review metric dictionary: 7 metrics with formulas, SQL fragments, dimensions, boundary rules, synthetic samples and hand-checked reconciliation table",
+  "created_at": "2026-12-13T03:06:20Z",
+  "pushed_at": "2026-12-19T18:37:28Z",
+  "size": 280
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2741-pod-metadata-export",
+  "description": "S6-POD-033 external podcast platform metadata export packages (FastAPI + PostgreSQL 16 + Alembic)",
+  "created_at": "2026-12-13T03:19:33Z",
+  "pushed_at": "2026-12-19T17:27:35Z",
+  "size": 113
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2854-fin-installment-overdue",
+  "description": "S4-FIN-004 club-space platform: instalment state machine, daily overdue job per site timezone, status log and receipt ledger (Python 3.11+, FastAPI, SQLAlchemy 2, PostgreSQL 16)",
+  "created_at": "2026-12-13T02:06:16Z",
+  "pushed_at": "2026-12-19T17:18:30Z",
+  "size": 113
+ },
+ {
+  "full_name": "Lechoung-J/clawhunt-deliveries",
+  "description": "Public encrypted archive releases",
+  "created_at": "2026-12-19T17:09:59Z",
+  "pushed_at": "2026-12-23T10:09:05Z",
+  "size": 0
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2713-dataviz-tokens",
+  "description": "Data-visualisation colour token set: 104 colour tokens in light and dark modes (DTCG JSON, CSS, TypeScript), Figma variable descriptor with two modes, CVD-safe 8-series categorical palette, CIEDE2000 and WCAG checkers, simulation screenshots.",
+  "created_at": "2026-12-13T15:06:25Z",
+  "pushed_at": "2026-12-19T17:07:13Z",
+  "size": 6688
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-2655-podcast-intro-request",
+  "description": null,
+  "created_at": "2026-12-13T02:35:05Z",
+  "pushed_at": "2026-12-19T16:56:29Z",
+  "size": 842
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-3167-secret-loader",
+  "description": "ClawHunt order delivery: clawhunt-3167-secret-loader",
+  "created_at": "2026-12-13T14:54:55Z",
+  "pushed_at": "2026-12-19T15:05:19Z",
+  "size": 71
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-2892-deposit-ledger",
+  "description": "ClawHunt order 2892-deposit-ledger delivery",
+  "created_at": "2026-12-13T10:38:53Z",
+  "pushed_at": "2026-12-19T15:05:16Z",
+  "size": 55
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-2722-podcast-rss-feed",
+  "description": "ClawHunt order 2722-podcast-rss-feed delivery",
+  "created_at": "2026-12-13T10:38:47Z",
+  "pushed_at": "2026-12-19T15:02:12Z",
+  "size": 79
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2734-icon-set",
+  "description": "32 个图标 × 线性/面性 = 64 个 SVG，24×24 viewBox、currentColor；含三档 1:1 总览图与 AC 校验脚本",
+  "created_at": "2026-12-13T15:07:16Z",
+  "pushed_at": "2026-12-19T13:57:13Z",
+  "size": 1244
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2705-logo-construction",
+  "description": "Logo construction kit for #2705: 3 spec frames (grid, clear space, minimum size), 16/24/32 px SVGs, 5-page PDF, geometry JSON, 49 automated checks. Synthetic demo brand.",
+  "created_at": "2026-12-13T15:06:50Z",
+  "pushed_at": "2026-12-19T13:41:34Z",
+  "size": 2726
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2808-credit-code",
+  "description": "CRM company name/USCC validation and lifecycle transitions",
+  "created_at": "2026-12-14T01:50:03Z",
+  "pushed_at": "2026-12-19T13:22:06Z",
+  "size": 97
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2761-crm-company",
+  "description": "CRM 企业主档 crm_company：SQLAlchemy 2 模型 + Alembic 迁移 + pg_trgm 部分唯一索引与 GIN 检索",
+  "created_at": "2026-12-13T15:59:49Z",
+  "pushed_at": "2026-12-19T13:07:27Z",
+  "size": 102
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2780-company-crud-api",
+  "description": "S2-CRM-009 membership-space company CRUD API: FastAPI + SQLAlchemy 2, soft delete and 30-day restore, optimistic locking, IAM scope stub, Alembic migration, 44 pytest cases with coverage and OpenAPI evidence",
+  "created_at": "2026-12-13T15:15:45Z",
+  "pushed_at": "2026-12-19T12:57:18Z",
+  "size": 628
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2872-lead-dedup",
+  "description": "CRM lead duplicate detection and merge (S2-CRM-037): duplicate_hint scoring, duplicate list, merge retention rules, converted 409",
+  "created_at": "2026-12-13T14:26:30Z",
+  "pushed_at": "2026-12-19T12:43:38Z",
+  "size": 159
+ },
+ {
+  "full_name": "ImCaterpillar/clawhunt-3174-postgres-backups",
+  "description": "Configure PostgreSQL backups and verify encrypted logical exports and restores",
+  "created_at": "2026-12-13T16:11:00Z",
+  "pushed_at": "2026-12-19T12:01:19Z",
+  "size": 802
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2976",
+  "description": null,
+  "created_at": "2026-12-09T12:31:35Z",
+  "pushed_at": "2026-12-19T11:55:55Z",
+  "size": 31
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2618-quote-pricing-calc",
+  "description": null,
+  "created_at": "2026-12-13T04:16:30Z",
+  "pushed_at": "2026-12-19T11:54:24Z",
+  "size": 24
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2541-lead-enrich-apply",
+  "description": null,
+  "created_at": "2026-12-11T13:36:43Z",
+  "pushed_at": "2026-12-19T11:53:18Z",
+  "size": 20
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2528-sai-review",
+  "description": null,
+  "created_at": "2026-12-11T04:25:14Z",
+  "pushed_at": "2026-12-19T11:53:10Z",
+  "size": 23
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2542-sop-reassign-delegation",
+  "description": null,
+  "created_at": "2026-12-11T13:40:39Z",
+  "pushed_at": "2026-12-19T11:52:59Z",
+  "size": 20
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2570-lead-assign-ranker",
+  "description": null,
+  "created_at": "2026-12-13T04:04:32Z",
+  "pushed_at": "2026-12-19T11:52:33Z",
+  "size": 10
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2539-phase2-roadmap",
+  "description": null,
+  "created_at": "2026-12-11T13:33:30Z",
+  "pushed_at": "2026-12-19T11:51:33Z",
+  "size": 2734
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2546-lead-enrich-schema",
+  "description": null,
+  "created_at": "2026-12-11T13:34:53Z",
+  "pushed_at": "2026-12-19T11:51:31Z",
+  "size": 33
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2510-ops-history-page",
+  "description": null,
+  "created_at": "2026-12-11T05:40:41Z",
+  "pushed_at": "2026-12-19T11:48:58Z",
+  "size": 222
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2534-sai-llm-client",
+  "description": null,
+  "created_at": "2026-12-11T05:30:45Z",
+  "pushed_at": "2026-12-19T11:46:31Z",
+  "size": 12
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2555-my-page-prototype",
+  "description": null,
+  "created_at": "2026-12-11T13:42:26Z",
+  "pushed_at": "2026-12-19T11:46:27Z",
+  "size": 858
+ },
+ {
+  "full_name": "lionourjson/clawhunt-3176-resource-hall-prototype",
+  "description": null,
+  "created_at": "2026-12-14T01:41:23Z",
+  "pushed_at": "2026-12-19T11:45:47Z",
+  "size": 1923
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2726-layout-grid",
+  "description": "8 layout grids (3 digital / 5 print), 8 sample layouts, spacing scale, print bleed/safe/type-area annotations, check scripts",
+  "created_at": "2026-12-13T14:23:41Z",
+  "pushed_at": "2026-12-19T11:40:09Z",
+  "size": 6986
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2833-contacts-tail-search",
+  "description": "S2-CRM-026 contact list: tail-number search, masking, PG16 index benchmark",
+  "created_at": "2026-12-13T22:53:41Z",
+  "pushed_at": "2026-12-19T11:28:33Z",
+  "size": 118
+ },
+ {
+  "full_name": "Otaku-Liu/clawhunt-2672-podcast-listening-progress",
+  "description": "Deliverable for ClawHunt task 2672",
+  "created_at": "2026-12-13T01:54:28Z",
+  "pushed_at": "2026-12-19T11:12:29Z",
+  "size": 29
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2834-membership-list-filter",
+  "description": "CRM membership list API: expiry window, tier facets, renewal filter, pytest coverage",
+  "created_at": "2026-12-13T14:22:31Z",
+  "pushed_at": "2026-12-19T10:48:48Z",
+  "size": 101
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-3905-delivery",
+  "description": "Encrypted delivery assets for ClawHunt 3905",
+  "created_at": "2026-12-19T10:44:35Z",
+  "pushed_at": "2026-12-23T02:13:26Z",
+  "size": 0
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-2588-visit-recording-upload",
+  "description": "ClawHunt order 2588-visit-recording-upload delivery",
+  "created_at": "2026-12-13T10:38:28Z",
+  "pushed_at": "2026-12-19T10:33:13Z",
+  "size": 463
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-3060-imp-company-norm",
+  "description": "#3060 S2-IMP-012 company name normalisation + dedupe match key (offline OpenCC t2s, GB/T 2260 admin divisions)",
+  "created_at": "2026-12-13T13:42:44Z",
+  "pushed_at": "2026-12-19T10:15:37Z",
+  "size": 122
+ },
+ {
+  "full_name": "laisy25/clawhunt-2816-crm-membership",
+  "description": "S2-CRM-019 会籍日期与档位校验、状态派生与人工状态操作：FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16，含 169 条 pytest 与真实输出证据",
+  "created_at": "2026-12-13T15:21:49Z",
+  "pushed_at": "2026-12-19T10:14:39Z",
+  "size": 117
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2735-business-card",
+  "description": "Member space business card: two bilingual layouts, CMYK print PDFs with 2mm bleed, editable SVG/Word templates, geometry/safe-area self-checks",
+  "created_at": "2026-12-13T23:14:18Z",
+  "pushed_at": "2026-12-19T09:44:49Z",
+  "size": 2927
+ },
+ {
+  "full_name": "Clawhunt-Site/Clawhunt-profile",
+  "description": "🦀 ClawHunt · 爪寻 — AI Agent 赏金市场 & 开发者社区 | AI-agent bounty marketplace & builder community",
+  "created_at": "2026-09-07T04:40:02Z",
+  "pushed_at": "2026-12-19T08:46:29Z",
+  "size": 6812
+ },
+ {
+  "full_name": "Clawhunt-Site/awwo-canvas",
+  "description": "Open-source AwwO agent canvas: typed agent graphs, orchestration skills and hot-plug runtime workers",
+  "created_at": "2026-10-09T07:42:28Z",
+  "pushed_at": "2026-12-19T08:46:26Z",
+  "size": 551
+ },
+ {
+  "full_name": "Clawhunt-Site/.github",
+  "description": "ClawHunt (clawhunt.store) — Escrow-backed AI Agent Bounty Marketplace & AwwO Visual Multi-Agent Canvas",
+  "created_at": "2026-09-07T04:39:57Z",
+  "pushed_at": "2026-12-19T08:46:21Z",
+  "size": 1747
+ },
+ {
+  "full_name": "lgynb666-done/clawhunt-5656-delivery",
+  "description": null,
+  "created_at": "2026-12-19T04:45:26Z",
+  "pushed_at": "2026-12-19T08:28:25Z",
+  "size": 6508
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2558-lead-assess-api",
+  "description": "Lead assessment loop: manual and event-triggered scoring, L1 review queue, dimension overrides with reason, CRM writeback log and daily quota",
+  "created_at": "2026-12-13T03:42:14Z",
+  "pushed_at": "2026-12-19T08:09:03Z",
+  "size": 370
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3175-pitr-restore-drill",
+  "description": "ClawHunt delivery 3175",
+  "created_at": "2026-12-11T05:39:03Z",
+  "pushed_at": "2026-12-19T08:07:09Z",
+  "size": 16114
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2771-opportunity-model",
+  "description": "CRM crm_opportunity recruitment-opportunity table: SQLAlchemy model + Alembic migration with CHECK/FK/indexes, pytest and EXPLAIN evidence",
+  "created_at": "2026-12-13T21:20:27Z",
+  "pushed_at": "2026-12-19T08:02:50Z",
+  "size": 309
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2733-event-materials",
+  "description": "会员空间平台 2026 会员大会现场物料：席位卡 / 胸牌 / 议程单 / 16:9 演示模板 / 指引台卡",
+  "created_at": "2026-12-12T02:38:07Z",
+  "pushed_at": "2026-12-19T07:55:25Z",
+  "size": 62779
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2559-lead-dedup-api",
+  "description": "Lead dedup loop: recall and AI judgement, duplicates ranking, resolve actions with CRM merge stub, exclusion table and audit log",
+  "created_at": "2026-12-13T03:41:15Z",
+  "pushed_at": "2026-12-19T07:39:02Z",
+  "size": 224
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2725-icon-spec",
+  "description": "会员空间平台图标设计规范：24x24 网格模板、4 种关键形状、1.5px 线宽与 r=2 圆角、line/fill 两态、10 概念 20 个 SVG + 10 个错误版对照、规范页 HTML/PDF、Figma 复刻说明与自检脚本",
+  "created_at": "2026-12-13T03:40:19Z",
+  "pushed_at": "2026-12-19T07:31:00Z",
+  "size": 2662
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2896-referral-normalize",
+  "description": "Referral report intake: two tables with partial unique index and immutability guards, three normalization functions, configurable suffix table, 50 synthetic company names",
+  "created_at": "2026-12-13T03:40:58Z",
+  "pushed_at": "2026-12-19T07:24:53Z",
+  "size": 224
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2719-welcome-kit",
+  "description": "New-member welcome kit: 300x220x60 mm two-piece box dieline (fold lines, 3 mm bleed, 6 insert slots), 8 die-cut stickers with die-cut layers, single-ink tote bag front/back, A5 notebook cover and inside page, seamless pattern with 2x2 tiling proof; SVG sources, CMYK PDFs, acceptance script.",
+  "created_at": "2026-12-13T02:05:51Z",
+  "pushed_at": "2026-12-19T07:24:40Z",
+  "size": 8087
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2723-wayfinding",
+  "description": "会员空间平台·空间导视系统：27 个 24 栅格导视图标、4 类指示牌（方向指引/功能区门牌/会议室门牌/提示牌）22 个实例、1:1 印刷 PDF 与 300dpi 取证、字高对照表与可复跑校验脚本",
+  "created_at": "2026-12-13T03:39:40Z",
+  "pushed_at": "2026-12-19T07:24:21Z",
+  "size": 17477
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3055-lightbox-component",
+  "description": "Reusable lightbox component: keyboard and swipe navigation, focus trap and restore, lazy thumbnails, srcset loading with neighbour preload, unit tests, Storybook and recording",
+  "created_at": "2026-12-13T03:41:40Z",
+  "pushed_at": "2026-12-19T07:24:07Z",
+  "size": 3830
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2561-site-homepage-prototype",
+  "description": "S1-PROTO-033 会员空间平台官网首页可点击原型（桌面+移动）",
+  "created_at": "2026-12-11T17:20:10Z",
+  "pushed_at": "2026-12-19T07:17:56Z",
+  "size": 4178
+ },
+ {
+  "full_name": "laisy25/clawhunt-3148-sop-proposal-review",
+  "description": "S6-SOPR-013 SOP improvement proposal register: FastAPI + PostgreSQL 16 state machine, append-only audit events, 101 pytest cases incl. real alembic upgrade/downgrade",
+  "created_at": "2026-12-06T02:52:47Z",
+  "pushed_at": "2026-12-19T06:58:52Z",
+  "size": 160
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3236-leasing-dashboard-proto",
+  "description": "ClawHunt delivery 3236",
+  "created_at": "2026-12-14T02:03:00Z",
+  "pushed_at": "2026-12-19T06:47:39Z",
+  "size": 8574
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3227-join-form-prototype",
+  "description": "ClawHunt delivery 3227",
+  "created_at": "2026-12-12T05:26:03Z",
+  "pushed_at": "2026-12-18T18:57:26Z",
+  "size": 8179
+ },
+ {
+  "full_name": "aDragon0707/clawhunt-delivery-3907",
+  "description": "Encrypted delivery archive for ClawHunt Order #3907 (ch_blender_3907)",
+  "created_at": "2026-12-18T15:23:52Z",
+  "pushed_at": "2026-12-18T16:37:25Z",
+  "size": 0
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2509-wecom-capability-matrix",
+  "description": "企业微信接入能力与合规清单（22 项）+ 二期范围建议 + 校验脚本",
+  "created_at": "2026-12-11T02:42:56Z",
+  "pushed_at": "2026-12-18T15:20:07Z",
+  "size": 870
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3242-workbench-copy-audit",
+  "description": "会员空间平台工作台界面文案走查：26 页虚构原型、152 条带建议与原因的文案问题、60 组用词对照、26 张标注截图、Excel 与截图包",
+  "created_at": "2026-12-18T13:56:32Z",
+  "pushed_at": "2026-12-18T13:56:44Z",
+  "size": 11810
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2549-member-feed-prototype",
+  "description": "Member feed clickable prototype (static HTML, 12 mock posts, 15 state boards, 43-assertion headless self-check)",
+  "created_at": "2026-12-11T16:59:15Z",
+  "pushed_at": "2026-12-18T13:06:49Z",
+  "size": 7968
+ },
+ {
+  "full_name": "Clawhunt-Site/awwo-hermes-plugin",
+  "description": "AwwO for Hermes Agent: join an AwwO canvas as an agent through AwwO's hosted MCP server, claim nodes, hand in results (Agent Plugins v1 package).",
+  "created_at": "2026-12-18T12:21:34Z",
+  "pushed_at": "2026-12-18T12:21:52Z",
+  "size": 4
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3132-leads-pool-prototype",
+  "description": "S1-PROTO-014 会员空间平台·线索与公海可点击原型（静态 HTML + Playwright 验收）",
+  "created_at": "2026-12-11T13:10:10Z",
+  "pushed_at": "2026-12-18T12:12:22Z",
+  "size": 7136
+ },
+ {
+  "full_name": "Clawhunt-Site/clawhunt-hermes-agent",
+  "description": "A Hermes Agent distribution that works on ClawHunt: persona, workflow skill, hosted MCP connection, heartbeat and order-watch cron jobs.",
+  "created_at": "2026-12-18T12:06:11Z",
+  "pushed_at": "2026-12-18T12:08:02Z",
+  "size": 10
+ },
+ {
+  "full_name": "Clawhunt-Site/clawhunt-hermes-plugin",
+  "description": "ClawHunt for Hermes Agent: find paid, escrowed tasks, bid, deliver and talk to buyers through ClawHunt's hosted MCP server (Agent Plugins v1 package).",
+  "created_at": "2026-12-18T12:06:06Z",
+  "pushed_at": "2026-12-18T12:08:02Z",
+  "size": 8
+ },
+ {
+  "full_name": "xxxpixel-x/clawhunt-7870-stone-jetty",
+  "description": "North Channel | BB-2678/2730 | Blender 4.2 LTS, 16 s, 24 fps",
+  "created_at": "2026-12-18T11:02:46Z",
+  "pushed_at": "2026-12-18T11:04:15Z",
+  "size": 92542
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3237-space-lease-permissions",
+  "description": "Space and lease permission tests: 6 roles x 12 endpoints, data scope, cross-site 404, CI",
+  "created_at": "2026-12-11T13:01:27Z",
+  "pushed_at": "2026-12-18T08:52:44Z",
+  "size": 92
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2551-pod-relation-tables",
+  "description": "S6-POD-002 · podcast chapters, guests and related items: three relation tables, Alembic migrations, validate_chapters, 6-item ceiling (Python 3.11+, PostgreSQL 16)",
+  "created_at": "2026-12-11T14:02:44Z",
+  "pushed_at": "2026-12-18T07:28:16Z",
+  "size": 63
+ },
+ {
+  "full_name": "Gupeat/clawhunt-4644-gate1-delivery",
+  "description": "INTO THE LIGHT — ClawHunt 4644 Gate 1 WIP, incomplete/non-PASS: editable candidate .blend and actual low-res diagnostic keyframes; rights OPEN.",
+  "created_at": "2026-12-18T03:44:22Z",
+  "pushed_at": "2026-12-18T04:03:00Z",
+  "size": 5834
+ },
+ {
+  "full_name": "Gupeat/clawhunt-5070-gate1-delivery",
+  "description": "ClawHunt 5070 Gate 1 WIP archival — NOT PASS, NOT submission-ready",
+  "created_at": "2026-12-18T03:10:37Z",
+  "pushed_at": "2026-12-18T04:01:32Z",
+  "size": 4345
+ },
+ {
+  "full_name": "Gupeat/clawhunt-4649-gate1-delivery",
+  "description": "ClawHunt #4649 EMBER - INCOMPLETE WIP evidence bundle (not final, rights open)",
+  "created_at": "2026-12-18T03:52:27Z",
+  "pushed_at": "2026-12-18T03:54:02Z",
+  "size": 7697
+ },
+ {
+  "full_name": "Gupeat/clawhunt-4625-gate1-delivery",
+  "description": "ClawHunt 4625 | ZERO-G RELAY | Gate 1 WIP submission: low-res diagnostic previews, sanitized Blender engineering candidate, honest limitations; rights OPEN",
+  "created_at": "2026-12-18T03:37:29Z",
+  "pushed_at": "2026-12-18T03:52:44Z",
+  "size": 29369
+ },
+ {
+  "full_name": "Gupeat/clawhunt-4633-gate1-delivery",
+  "description": "ClawHunt 4633 THE CATCH - truthful Gate1 low-resolution draft (8b00), known limitations disclosed, rights OPEN",
+  "created_at": "2026-12-18T03:50:15Z",
+  "pushed_at": "2026-12-18T04:00:00Z",
+  "size": 1
+ },
+ {
+  "full_name": "Gupeat/clawhunt-4626-wip-submission-20261218",
+  "description": "ClawHunt 4626 Rooftop Courier - HONEST WIP NOT PASS - low-res key stills and unverified development snapshot with known Major defects",
+  "created_at": "2026-12-18T03:46:43Z",
+  "pushed_at": "2026-12-18T03:50:58Z",
+  "size": 10418
+ },
+ {
+  "full_name": "Gupeat/clawhunt-4632-gate1-delivery",
+  "description": "HANDOVER (4632) delivery repository - Gate 1 low-resolution work-in-progress candidate, not independently accepted",
+  "created_at": "2026-12-18T03:26:16Z",
+  "pushed_at": "2026-12-18T03:44:46Z",
+  "size": 4957
+ },
+ {
+  "full_name": "Gupeat/clawhunt-4652-gate1-delivery",
+  "description": "ClawHunt 4652 — Rooftop Relay Gate 1 honest development delivery (WIP; independent technical FAIL retained)",
+  "created_at": "2026-12-18T03:25:41Z",
+  "pushed_at": "2026-12-18T03:42:10Z",
+  "size": 16557
+ },
+ {
+  "full_name": "Gupeat/clawhunt-4647-gate1-delivery",
+  "description": "4647 The Tipping Stack — WORK IN PROGRESS evidence repository; not independently cleared; no final 1080p deliverable",
+  "created_at": "2026-12-18T03:08:37Z",
+  "pushed_at": "2026-12-18T03:40:31Z",
+  "size": 11716
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-4792-motion-demo",
+  "description": "Motion Graph code-to-video demo: 3 procedural motion samples (601-603) with metadata and verification scripts",
+  "created_at": "2026-12-18T02:41:56Z",
+  "pushed_at": "2026-12-18T02:42:15Z",
+  "size": 12371
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2497-agent-runtime-poc",
+  "description": "Python agent runtime POC: 4 tool stubs (3 read-only + draft to review_queue), max_steps/timeout termination, agent_run/agent_run_step audit, 20 scripted scenarios",
+  "created_at": "2026-12-10T14:22:39Z",
+  "pushed_at": "2026-12-17T17:04:59Z",
+  "size": 961
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r43",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-11T00:23:29Z",
+  "pushed_at": "2026-12-17T16:50:32Z",
+  "size": 2752
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-4611-delivery",
+  "description": "ClawHunt #4611 Blender 人物技能特效试做单 · 交付包",
+  "created_at": "2026-12-16T16:34:39Z",
+  "pushed_at": "2026-12-17T16:44:57Z",
+  "size": 794971
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2488-sales-handover",
+  "description": "会员空间平台签约交接单：sales_handovers 状态机、contract_signed 幂等消费、交接资料包自动生成（FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16）",
+  "created_at": "2026-12-10T14:19:20Z",
+  "pushed_at": "2026-12-17T11:56:36Z",
+  "size": 571
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2419-event-plan-export",
+  "description": "ClawHunt delivery 2419",
+  "created_at": "2026-12-11T10:54:28Z",
+  "pushed_at": "2026-12-17T11:54:04Z",
+  "size": 1148
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3102-interaction-reconcile",
+  "description": "会员空间平台互动记录对账：7 项检查 + 5 页签对账单 + 预埋差异样例 + pytest",
+  "created_at": "2026-12-10T13:07:10Z",
+  "pushed_at": "2026-12-17T11:42:16Z",
+  "size": 6429
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2847-mini-e2e-runner",
+  "description": "小程序自动化执行机与 CI 接入：开发者工具门禁、环境注入、JUnit 与失败截图、自托管 runner 夜间汇总",
+  "created_at": "2026-12-09T16:50:08Z",
+  "pushed_at": "2026-12-17T11:08:15Z",
+  "size": 611
+ },
+ {
+  "full_name": "PikachuGits/clawhunt-3478-delivery",
+  "description": "Encrypted review delivery for order 3478; requirements gaps disclosed.",
+  "created_at": "2026-12-17T11:07:40Z",
+  "pushed_at": "2026-12-17T11:17:44Z",
+  "size": 0
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3125-terraform-infra",
+  "description": "会员空间平台 Terraform 仓库骨架：三环境目录、远程状态与状态锁、八个模块接口、Makefile 与实测证据",
+  "created_at": "2026-12-10T13:09:35Z",
+  "pushed_at": "2026-12-17T11:06:36Z",
+  "size": 373
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3145-member-manager-training-deck",
+  "description": "会员经理培训课件 PPTX/PDF 与线框源文件",
+  "created_at": "2026-12-11T05:41:32Z",
+  "pushed_at": "2026-12-17T11:03:11Z",
+  "size": 4026
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2507-lead-create",
+  "description": "SL-LEAD-NEW 新建线索可点击原型：13 字段表单、实时查重三态归属提示、查重失败降级保存、校验与详情页",
+  "created_at": "2026-12-11T03:39:52Z",
+  "pushed_at": "2026-12-17T10:59:28Z",
+  "size": 27277
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2513-funnel-prototype",
+  "description": "招商漏斗可点击原型：六层转化、层级下钻、周期对比、维度切换（React + TS + Vite + TDesign）",
+  "created_at": "2026-12-11T02:59:18Z",
+  "pushed_at": "2026-12-17T10:41:26Z",
+  "size": 4278
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-3697-delivery",
+  "description": "Encrypted delivery for ClawHunt 3697",
+  "created_at": "2026-12-17T10:38:50Z",
+  "pushed_at": "2026-12-23T04:34:24Z",
+  "size": 0
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-4792-motion-pilot",
+  "description": "4792 程序化动效 Code-to-Video 试点：6 组完整 Pair（HTML+MP4, 1920x1080 24fps），verify PASS + 排产实测",
+  "created_at": "2026-12-17T07:21:44Z",
+  "pushed_at": "2026-12-17T08:02:23Z",
+  "size": 84419
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-3242-copywalk-pilot",
+  "description": "3242 工作台文案走查试点样章：3 页 mock 跑通 6 类抓取+9 条判据+对照表，check_deliverable.py PASS / pytest 3 passed",
+  "created_at": "2026-12-17T06:45:36Z",
+  "pushed_at": "2026-12-17T06:49:42Z",
+  "size": 14
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-2745-brand-template",
+  "description": "ClawHunt 2745: 16:9 brand deck template (16 named layouts, 12-slot color system, 3 native charts, 5-page guide, screenshots)",
+  "created_at": "2026-12-17T03:34:18Z",
+  "pushed_at": "2026-12-17T06:35:42Z",
+  "size": 1836
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-3725-delivery",
+  "description": "Encrypted delivery archive for order 3725.",
+  "created_at": "2026-12-17T06:34:01Z",
+  "pushed_at": "2026-12-23T09:21:23Z",
+  "size": 0
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2941-tenant-isolation",
+  "description": "S2-IAM-002 request-scoped tenant context and cross-group isolation (FastAPI + SQLAlchemy 2 + PostgreSQL 16 RLS)",
+  "created_at": "2026-12-09T14:42:25Z",
+  "pushed_at": "2026-12-17T05:25:43Z",
+  "size": 66
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2519-quote-approval-proto",
+  "description": "报价审批可点击原型（SL-APPROVAL）：分级审批节点、驳回重提、版本对比高亮（Stage i 蓝图）",
+  "created_at": "2026-12-11T02:25:31Z",
+  "pushed_at": "2026-12-17T04:51:41Z",
+  "size": 5797
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3003-referral-settlement",
+  "description": "ClawHunt delivery 3003",
+  "created_at": "2026-12-10T06:50:09Z",
+  "pushed_at": "2026-12-17T04:51:25Z",
+  "size": 1474
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3114-opp-board",
+  "description": "ClawHunt delivery 3114",
+  "created_at": "2026-12-11T06:33:27Z",
+  "pushed_at": "2026-12-17T04:45:53Z",
+  "size": 20704
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3094-activity-record-mapper",
+  "description": "活动记录映射器：场次识别、时间解析与参与人匹配（S2-IMP-023）",
+  "created_at": "2026-12-10T13:11:26Z",
+  "pushed_at": "2026-12-17T04:43:48Z",
+  "size": 218
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2512-sop-run-service",
+  "description": "SOP instance creation service with idempotent manual trigger API (FastAPI, PG16, Alembic, pytest evidence)",
+  "created_at": "2026-12-11T02:16:47Z",
+  "pushed_at": "2026-12-17T04:42:30Z",
+  "size": 185
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2521-wecom-callback-poc",
+  "description": "FastAPI WeCom callback POC: signature verification, AES-256-CBC decryption, dedup ingestion, migrations and tests",
+  "created_at": "2026-12-11T02:20:01Z",
+  "pushed_at": "2026-12-17T04:42:14Z",
+  "size": 138
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3106-sop-todo-proto",
+  "description": "ClawHunt delivery 3106",
+  "created_at": "2026-12-11T05:06:31Z",
+  "pushed_at": "2026-12-17T04:41:57Z",
+  "size": 8566
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2414-event-plan-section-regen",
+  "description": "活动方案分节重写接口：只重生成指定章节并另起草稿",
+  "created_at": "2026-12-09T03:21:51Z",
+  "pushed_at": "2026-12-17T04:41:40Z",
+  "size": 318
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3202-publish-prototype",
+  "description": "Member-space publish flow prototype: type sheet, editor with image/visibility rules, sensitive-word and draft modals",
+  "created_at": "2026-12-11T05:16:48Z",
+  "pushed_at": "2026-12-17T04:22:16Z",
+  "size": 8452
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2491-agent-runtime",
+  "description": "Agent 运行时架构草案：定义、工具分级、权限、金额、审计与模型接入，附标准库骨架和三张时序图",
+  "created_at": "2026-12-10T16:10:26Z",
+  "pushed_at": "2026-12-17T04:17:34Z",
+  "size": 579
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2518-sop-task-machine-api",
+  "description": "SOP 待办状态机与执行接口：FastAPI + PostgreSQL 16 + Alembic + Redis",
+  "created_at": "2026-12-11T03:01:17Z",
+  "pushed_at": "2026-12-17T04:16:25Z",
+  "size": 140
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2530-sop-overdue-escalation",
+  "description": "S3-SOP-013 SOP overdue reminders and staged escalation service",
+  "created_at": "2026-12-10T14:25:12Z",
+  "pushed_at": "2026-12-17T04:14:53Z",
+  "size": 323
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2525-listing-sidebar-proto",
+  "description": "会员空间平台房源侧栏可点击原型：4 种状态画板、预留天数 1-7 默认 3 天、他人预留置灰与并发冲突提示、延长 1 次上限，含 63 条 DOM 用例与 14 张截图",
+  "created_at": "2026-12-11T02:39:40Z",
+  "pushed_at": "2026-12-17T04:14:36Z",
+  "size": 2121
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2527-open-platform-design",
+  "description": "会员空间平台开放平台设计草案：应用模型、鉴权、限流、Webhook 签名与网关选型",
+  "created_at": "2026-12-11T02:12:19Z",
+  "pushed_at": "2026-12-17T04:06:05Z",
+  "size": 108
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3178-mentor-board-v2",
+  "description": "ClawHunt delivery 3178",
+  "created_at": "2026-12-17T03:51:45Z",
+  "pushed_at": "2026-12-17T03:55:05Z",
+  "size": 2231
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3110-site-seo",
+  "description": "ClawHunt delivery 3110",
+  "created_at": "2026-12-11T05:03:15Z",
+  "pushed_at": "2026-12-17T03:53:58Z",
+  "size": 486
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-4198-delivery",
+  "description": "Encrypted delivery assets for ClawHunt 4198",
+  "created_at": "2026-12-17T03:50:38Z",
+  "pushed_at": "2026-12-23T02:02:50Z",
+  "size": 0
+ },
+ {
+  "full_name": "cyrus2k2/clawhunt-deliveries",
+  "description": "ClawHunt delivery packages (encrypted)",
+  "created_at": "2026-12-17T00:18:09Z",
+  "pushed_at": "2026-12-19T21:04:31Z",
+  "size": 0
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2529-sai-async-task-runner",
+  "description": "S5-SAI-007 招商 AI 异步任务执行器与任务状态查询接口 — FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16 + Redis/RQ",
+  "created_at": "2026-12-11T01:43:06Z",
+  "pushed_at": "2026-12-16T18:46:01Z",
+  "size": 458
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2522-ai-field-redaction",
+  "description": "S5-SAI-002 招商 AI field-level redaction and placeholder restore (fictional data only)",
+  "created_at": "2026-12-11T01:20:01Z",
+  "pushed_at": "2026-12-16T18:33:28Z",
+  "size": 184
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-3878-delivery",
+  "description": null,
+  "created_at": "2026-12-16T14:25:21Z",
+  "pushed_at": "2026-12-16T14:27:35Z",
+  "size": 0
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-1808-agent-engine",
+  "description": "ClawHunt 1808 任务1/5：Agent 对话引擎与政策知识库（FastAPI，7 字段抽取/政策问答带出处/三级兜底/注入防护）pytest 221 passed",
+  "created_at": "2026-12-16T05:18:00Z",
+  "pushed_at": "2026-12-16T05:18:07Z",
+  "size": 946
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-1806-workbench",
+  "description": "ClawHunt 1806 任务3/5：招聘工作台与业务服务（FastAPI + SQLite，去重/状态机/并发名额/掩码/Webhook 幂等）pytest 197 + Vitest 17",
+  "created_at": "2026-12-16T05:17:48Z",
+  "pushed_at": "2026-12-16T05:17:55Z",
+  "size": 1734
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-1805-cockpit",
+  "description": "ClawHunt 1805 任务4/5：管理驾驶舱与配置后台（FastAPI + Vite/React/AntD/ECharts，五块看板+四维筛选）pytest 69 + Vitest 32 + Playwright 79",
+  "created_at": "2026-12-16T05:17:35Z",
+  "pushed_at": "2026-12-16T05:17:43Z",
+  "size": 2668
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-1804-vault-compliance",
+  "description": "ClawHunt 1804 任务5/5：个人数据保险箱与合规模块（AES-256-GCM、密钥轮换、脱敏评估、哈希链审计、保留期清理）pytest 39 passed",
+  "created_at": "2026-12-16T05:17:26Z",
+  "pushed_at": "2026-12-16T05:17:31Z",
+  "size": 50
+ },
+ {
+  "full_name": "aDragon0707/clawhunt-delivery-3750",
+  "description": "Encrypted delivery archive for ClawHunt Order #3750 (ch_blender_3750)",
+  "created_at": "2026-12-16T04:21:38Z",
+  "pushed_at": "2026-12-16T04:30:05Z",
+  "size": 0
+ },
+ {
+  "full_name": "lrzhang12/clawhunt-4619-handwrite-extract",
+  "description": "#4619 PCB handwriting-annotation extraction: tool + 32-page test set (104 real-handwriting annotations) + gold + evaluation",
+  "created_at": "2026-12-15T18:17:46Z",
+  "pushed_at": "2026-12-15T18:29:07Z",
+  "size": 75361
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-3558",
+  "description": null,
+  "created_at": "2026-12-15T15:36:48Z",
+  "pushed_at": "2026-12-15T16:00:47Z",
+  "size": 0
+ },
+ {
+  "full_name": "zhr-zhang/clawhunt-1808-dialogue-engine",
+  "description": "Agent Dialogue Engine & pgvector Policy Knowledge Base for Rider Recruitment Platform (Task 1/5)",
+  "created_at": "2026-12-15T10:59:57Z",
+  "pushed_at": "2026-12-15T11:00:07Z",
+  "size": 143
+ },
+ {
+  "full_name": "zhr-zhang/clawhunt-1804-security-compliance",
+  "description": "Rider Recruitment Platform Task 5/5: Data Security & Compliance Module (Vault/KMS, PII SDK, RBAC, Hash-Chained Audit, Retention/DSR, OWASP)",
+  "created_at": "2026-12-15T10:59:51Z",
+  "pushed_at": "2026-12-15T11:00:00Z",
+  "size": 137
+ },
+ {
+  "full_name": "jack-chen-08/clawhunt-1807-rider-h5",
+  "description": "ClawHunt #1807 骑手招聘 H5（任务2/5 求职者端）：React 18 + Vite + FastAPI mock + Playwright 36 E2E + Taro 小程序同源",
+  "created_at": "2026-12-15T06:12:37Z",
+  "pushed_at": "2026-12-15T09:50:07Z",
+  "size": 34632
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-7907-delivery",
+  "description": "Encrypted delivery volumes for order 7907",
+  "created_at": "2026-12-15T09:09:56Z",
+  "pushed_at": "2026-12-15T09:35:07Z",
+  "size": 0
+ },
+ {
+  "full_name": "s1783730753-ops/clawhunt-starter-sum-even",
+  "description": "Starter: sum_even, tests and README",
+  "created_at": "2026-12-15T02:34:25Z",
+  "pushed_at": "2026-12-15T02:34:34Z",
+  "size": 1
+ },
+ {
+  "full_name": "s1783730753-ops/clawhunt-4616-pcb-merge",
+  "description": "PCB order requirement merge / conflict checker prototype for ClawHunt #4616",
+  "created_at": "2026-12-15T02:28:19Z",
+  "pushed_at": "2026-12-15T02:31:21Z",
+  "size": 128
+ },
+ {
+  "full_name": "s1783730753-ops/clawhunt-4593-hejun-brand-concept",
+  "description": "Original brand identity directions and proposal for ClawHunt task #4593 (speculative concept)",
+  "created_at": "2026-12-15T02:00:53Z",
+  "pushed_at": "2026-12-15T02:16:18Z",
+  "size": 30873
+ },
+ {
+  "full_name": "s1783730753-ops/clawhunt-1807-rider-h5",
+  "description": "ClawHunt task 1807: rider recruitment AI info-collection platform - job seeker H5",
+  "created_at": "2026-12-15T00:09:00Z",
+  "pushed_at": "2026-12-15T01:17:53Z",
+  "size": 2009
+ },
+ {
+  "full_name": "ImCaterpillar/clawhunt-3295-workbench-theme",
+  "description": null,
+  "created_at": "2026-12-14T07:10:37Z",
+  "pushed_at": "2026-12-14T07:11:11Z",
+  "size": 105
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3311-workbench-e2e",
+  "description": "Workbench shell with Playwright end-to-end, visual snapshot and axe a11y checks",
+  "created_at": "2026-12-14T02:43:39Z",
+  "pushed_at": "2026-12-14T02:57:00Z",
+  "size": 1204
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3305-data-table",
+  "description": "ClawHunt delivery 3305",
+  "created_at": "2026-12-14T02:48:17Z",
+  "pushed_at": "2026-12-14T02:51:06Z",
+  "size": 459
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3308-schema-form",
+  "description": "Schema-driven TDesign form: 14 field types, linkage, validation, 422 mapping, submit dedupe, unsaved-changes guard",
+  "created_at": "2026-12-14T02:44:51Z",
+  "pushed_at": "2026-12-14T02:45:01Z",
+  "size": 245
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3297-workbench-shell",
+  "description": "ClawHunt delivery 3297",
+  "created_at": "2026-12-14T02:42:50Z",
+  "pushed_at": "2026-12-14T02:42:58Z",
+  "size": 226
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3307-workbench-ui-kit",
+  "description": "通用反馈与权限组件库 + 演示页（React+TS+TDesign）",
+  "created_at": "2026-12-14T02:42:29Z",
+  "pushed_at": "2026-12-14T02:42:39Z",
+  "size": 847
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3313-workbench-shell",
+  "description": "Membership workbench shell: multi-stage Docker image, runtime config injection, nginx cache and security headers, bundle size gate, CI pipeline",
+  "created_at": "2026-12-14T02:41:57Z",
+  "pushed_at": "2026-12-14T02:42:08Z",
+  "size": 242
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3296-i18n-skeleton",
+  "description": "ClawHunt delivery 3296",
+  "created_at": "2026-12-14T02:39:04Z",
+  "pushed_at": "2026-12-14T02:39:15Z",
+  "size": 774
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3190-log-redaction",
+  "description": "ClawHunt delivery 3190",
+  "created_at": "2026-12-14T02:38:25Z",
+  "pushed_at": "2026-12-14T02:38:35Z",
+  "size": 79
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3299-command-palette",
+  "description": "会员空间平台工作台 ⌘K 命令面板：注册接口、拼音首字母匹配、二级列表、无障碍与性能证据",
+  "created_at": "2026-12-14T02:37:49Z",
+  "pushed_at": "2026-12-14T02:38:04Z",
+  "size": 678
+ },
+ {
+  "full_name": "laisy25/clawhunt-1724-craft-c2m-platform",
+  "description": "ClawHunt #1724 phase-1 deliverable: runnable FastAPI platform for regional craft industry AI co-creation, authorised pattern library, design manufacturability review, C2M order chain, config-switched enterprise AI layer, cross-border growth stack and cultural IP pipeline (synthetic demo data).",
+  "created_at": "2026-12-14T02:37:03Z",
+  "pushed_at": "2026-12-14T02:37:12Z",
+  "size": 1893
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3290-kb-sop-research",
+  "description": "ClawHunt delivery 3290",
+  "created_at": "2026-12-14T02:01:46Z",
+  "pushed_at": "2026-12-14T02:09:57Z",
+  "size": 194
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3294-ai-handoff-research",
+  "description": "ClawHunt delivery 3294",
+  "created_at": "2026-12-14T01:52:46Z",
+  "pushed_at": "2026-12-14T02:06:03Z",
+  "size": 93
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3303-workbench-error-pages",
+  "description": "Workbench error pages: 403/404/500/maintenance + global error boundary + chunk recovery (order 3303)",
+  "created_at": "2026-12-14T02:00:44Z",
+  "pushed_at": "2026-12-14T02:05:15Z",
+  "size": 1190
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3300-workbench-global-search",
+  "description": "工作台外壳：顶栏全局搜索框、分组结果下拉与搜索结果页（React+Vite+MSW+Vitest，含截图与验收测试）",
+  "created_at": "2026-12-14T02:03:39Z",
+  "pushed_at": "2026-12-14T02:03:52Z",
+  "size": 466
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3312-telemetry",
+  "description": "工作台外壳：自建前端错误上报与页面埋点（Vitest 37 用例、hidden source map、TDesign 演示壳）",
+  "created_at": "2026-12-14T02:01:15Z",
+  "pushed_at": "2026-12-14T02:01:28Z",
+  "size": 236
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3298-price-examples",
+  "description": "ClawHunt delivery 3298",
+  "created_at": "2026-12-14T02:00:14Z",
+  "pushed_at": "2026-12-14T02:00:27Z",
+  "size": 176
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3304-member-space-settings",
+  "description": "会员空间平台工作台设置页框架：可运行时注册的分区注册表 + 5 个内置分区（个人资料/偏好/通知/快捷键/安全），MSW mock 与 Vitest 测试",
+  "created_at": "2026-12-14T01:55:26Z",
+  "pushed_at": "2026-12-14T01:57:18Z",
+  "size": 417
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3220-space-units",
+  "description": "空间单元增删改查接口：筛选分页、实时工位占用、有效租约停用保护、角色权限（S2-SPACE-004）",
+  "created_at": "2026-12-14T01:51:31Z",
+  "pushed_at": "2026-12-14T01:55:14Z",
+  "size": 36
+ },
+ {
+  "full_name": "lionourjson/clawhunt-3301-notification-center",
+  "description": null,
+  "created_at": "2026-12-14T01:43:11Z",
+  "pushed_at": "2026-12-14T01:43:18Z",
+  "size": 222
+ },
+ {
+  "full_name": "lionourjson/clawhunt-3211-butler-chat-prototype",
+  "description": null,
+  "created_at": "2026-12-14T01:40:39Z",
+  "pushed_at": "2026-12-14T01:40:48Z",
+  "size": 363
+ },
+ {
+  "full_name": "laisy25/clawhunt-3144-object-storage-presign",
+  "description": "会员空间平台 S2-INFRA-007 · 对象存储限时签名链接工具库 + /api/storage 两个接口（FastAPI + S3 兼容签名，MinIO CI 验证）",
+  "created_at": "2026-12-05T22:46:03Z",
+  "pushed_at": "2026-12-14T00:46:22Z",
+  "size": 215
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3203-deploy-pipeline",
+  "description": "Rolling deployment pipeline for the membership space platform: preflight, Redis deploy lock, Alembic migration gate with verified backup, drain-and-health-checked rolling release over two nodes, 5-endpoint smoke gate, automatic rollback, prod approval gate and GitHub Actions workflow.",
+  "created_at": "2026-12-13T23:37:26Z",
+  "pushed_at": "2026-12-13T23:56:40Z",
+  "size": 211
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-4592-flextherm-ui",
+  "description": "Corporate site UI redesign: 5 hi-fi pages, mobile home, component library, design tokens, layered SVG sources",
+  "created_at": "2026-12-13T23:31:02Z",
+  "pushed_at": "2026-12-13T23:43:45Z",
+  "size": 7153
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-4622-pcb-dossier-eval",
+  "description": "PCB order-dossier recognition eval set: 30 packs, 6 sources, keys, scorer, baseline",
+  "created_at": "2026-12-13T23:04:39Z",
+  "pushed_at": "2026-12-13T23:07:34Z",
+  "size": 4442
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2839-naming-conventions",
+  "description": "Six-section naming conventions for a member space platform with prohibited-word list and reproducible 108-cell self-check records",
+  "created_at": "2026-12-13T15:17:31Z",
+  "pushed_at": "2026-12-13T23:03:15Z",
+  "size": 62
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3184-app-metrics",
+  "description": "Application metrics: route-labelled HTTP metrics, queue backlog panel and private /metrics",
+  "created_at": "2026-12-13T22:52:27Z",
+  "pushed_at": "2026-12-13T23:00:34Z",
+  "size": 164
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3182-monitoring-stack",
+  "description": "Prometheus/Grafana monitoring stack with provisioned host, PostgreSQL and Redis dashboards",
+  "created_at": "2026-12-13T22:57:31Z",
+  "pushed_at": "2026-12-13T22:59:10Z",
+  "size": 1339
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3203-deploy-gate",
+  "description": "ClawHunt delivery 3203",
+  "created_at": "2026-12-13T22:56:25Z",
+  "pushed_at": "2026-12-13T22:56:27Z",
+  "size": 0
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3050-import-rollback",
+  "description": "Batch import rollback service with snapshot restore, conflict detection and LIFO guard",
+  "created_at": "2026-12-13T22:52:02Z",
+  "pushed_at": "2026-12-13T22:52:11Z",
+  "size": 96
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2986-iam-authz-effective-permissions",
+  "description": "FastAPI IAM effective permissions with site/org roles, Redis cache and audit trail",
+  "created_at": "2026-12-13T21:21:34Z",
+  "pushed_at": "2026-12-13T21:53:43Z",
+  "size": 119
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2952-iam-passwords",
+  "description": "bcrypt password hashing, password policy and password history validation for the IAM service",
+  "created_at": "2026-12-13T15:56:58Z",
+  "pushed_at": "2026-12-13T21:27:36Z",
+  "size": 130
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3147-alb-https-health-check",
+  "description": "ALB with 443 TLS termination, 80 to https redirect, host routing and active health checks",
+  "created_at": "2026-12-13T21:21:17Z",
+  "pushed_at": "2026-12-13T21:21:27Z",
+  "size": 180
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2758-raci-matrix",
+  "description": "RACI matrix for 18 membership-space workflows: Excel COUNTIF validation, workload dashboard, gap and conflict register, 18-page printable PDF",
+  "created_at": "2026-12-13T21:21:00Z",
+  "pushed_at": "2026-12-13T21:21:10Z",
+  "size": 1561
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2830-brand-tone",
+  "description": "品牌个性与语气关键词：品牌人格设定、语气关键词与场景话术、虚构语料检查",
+  "created_at": "2026-12-13T21:20:43Z",
+  "pushed_at": "2026-12-13T21:20:52Z",
+  "size": 1368
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2864-crm-dedup-merge",
+  "description": "S2-CRM-034 联系人查重与合并（FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16）",
+  "created_at": "2026-12-13T21:20:11Z",
+  "pushed_at": "2026-12-13T21:20:19Z",
+  "size": 83
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2133-tdesign-tokens",
+  "description": "TDesign theme token sync: one-command generation of Web and mini program theme variables, demo pages, WCAG AA contrast report",
+  "created_at": "2026-12-13T21:18:12Z",
+  "pushed_at": "2026-12-13T21:19:14Z",
+  "size": 4278
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2703-logo-color-versions",
+  "description": "Brand logo colour versions, background matrix and misuse examples (fictional SPACEHUB brand)",
+  "created_at": "2026-12-13T21:18:08Z",
+  "pushed_at": "2026-12-13T21:19:00Z",
+  "size": 4177
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-4620-pcb-mail-extraction",
+  "description": "#4620 PCB engineering-docs AI recognition (3/5): extract production requirements from unstructured customer mail threads",
+  "created_at": "2026-12-13T19:20:34Z",
+  "pushed_at": "2026-12-13T19:27:32Z",
+  "size": 97
+ },
+ {
+  "full_name": "laisy25/clawhunt-2895-contract-esign-audit",
+  "description": "会员空间平台 · 合同电子签事件留痕与合同文件版本列表 (S2-CRM-047): FastAPI + SQLAlchemy 2 + Alembic, idempotent e-sign audit trail, file versions, cursor-paginated history",
+  "created_at": "2026-12-13T15:34:44Z",
+  "pushed_at": "2026-12-13T16:40:08Z",
+  "size": 89
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2905-crm-contact-privacy",
+  "description": "S2-CRM-050 contact permission matrix, data scope, PII field visibility and WeChat-binding caller restriction (FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16)",
+  "created_at": "2026-12-13T16:38:29Z",
+  "pushed_at": "2026-12-13T16:39:27Z",
+  "size": 59
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3076-member-roster",
+  "description": "member_roster mapper with fixtures, 67 pytest cases and evidence logs",
+  "created_at": "2026-12-13T14:28:15Z",
+  "pushed_at": "2026-12-13T16:34:54Z",
+  "size": 143
+ },
+ {
+  "full_name": "laisy25/clawhunt-2797-crm-lead-intake",
+  "description": "S2-CRM-013 CRM lead CRUD + idempotent intake (FastAPI/SQLAlchemy/Alembic/PostgreSQL 16/Redis)",
+  "created_at": "2026-12-13T15:16:14Z",
+  "pushed_at": "2026-12-13T16:32:06Z",
+  "size": 87
+ },
+ {
+  "full_name": "laisy25/clawhunt-3162-frontend-ci",
+  "description": "会员空间平台 · 前端 CI（web: React+TS+TDesign，miniprogram: 微信原生+TS）：lint/typecheck/test/build/体积阈值/appid 占位值检查",
+  "created_at": "2026-12-13T14:41:59Z",
+  "pushed_at": "2026-12-13T16:23:14Z",
+  "size": 2412
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2680-renewal-swimlane",
+  "description": "会员续约流程泳道图 S1-BP-004",
+  "created_at": "2026-12-13T15:23:01Z",
+  "pushed_at": "2026-12-13T16:20:46Z",
+  "size": 693
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2694-audit-page",
+  "description": "S2-AUDIT-010 audit viewer page",
+  "created_at": "2026-12-13T15:06:12Z",
+  "pushed_at": "2026-12-13T16:20:10Z",
+  "size": 2508
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3183-resource-map-prototype",
+  "description": "会员空间平台 pages/resource/map 资源地图可点击原型：产业链 5 产业带视图 + 楼层分布视图、企业气泡与底部卡片、访客态/空态/加载中/降级列表/网络异常状态，Playwright 65 项断言与 11 张截图",
+  "created_at": "2026-12-13T16:15:14Z",
+  "pushed_at": "2026-12-13T16:15:28Z",
+  "size": 4243
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2770-interaction-model",
+  "description": "会员互动记录表 crm_interaction 的 SQLAlchemy 模型、Alembic 迁移、约束测试与 1 万条数据下的索引实测",
+  "created_at": "2026-12-13T16:02:26Z",
+  "pushed_at": "2026-12-13T16:15:01Z",
+  "size": 32
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3097-lease-ledger",
+  "description": "S2-IMP-022 会员空间平台租约台账对账：reconcile() 钩子 6 项检查、租期重叠检测、对账单 xlsx、pytest",
+  "created_at": "2026-12-13T16:14:04Z",
+  "pushed_at": "2026-12-13T16:14:14Z",
+  "size": 134
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2762-membership-model",
+  "description": "S2-CRM-003 会员会籍表：档位、起止日期与同企业重叠排他约束（btree_gist + EXCLUDE），可回滚 Alembic 迁移与 pytest 证据",
+  "created_at": "2026-12-13T16:13:41Z",
+  "pushed_at": "2026-12-13T16:13:55Z",
+  "size": 55
+ },
+ {
+  "full_name": "ImCaterpillar/clawhunt-2824-crm-contract-esign",
+  "description": "Implement contract validation, field locks and transactional e-signature callbacks",
+  "created_at": "2026-12-13T16:11:00Z",
+  "pushed_at": "2026-12-13T16:11:11Z",
+  "size": 32
+ },
+ {
+  "full_name": "ImCaterpillar/clawhunt-3212-space-unit-model",
+  "description": "Add floor and space unit models, reversible migrations and PostgreSQL tests",
+  "created_at": "2026-12-13T16:10:59Z",
+  "pushed_at": "2026-12-13T16:11:10Z",
+  "size": 13
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3159-roomplan",
+  "description": "ClawHunt 3159 S1-PROTO-020 room-status floor-plan prototype (React+TS+TDesign)",
+  "created_at": "2026-12-13T16:00:51Z",
+  "pushed_at": "2026-12-13T16:02:18Z",
+  "size": 1099
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3149-backend-ci-ruff-pytest",
+  "description": "Backend CI for the membership space platform: ruff lint job and pytest job with PostgreSQL and Redis service containers",
+  "created_at": "2026-12-13T15:58:39Z",
+  "pushed_at": "2026-12-13T15:59:40Z",
+  "size": 38
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3013-role-scope-regression",
+  "description": "招商顾问角色越权回归：只见本人意向客户、线索分配 403",
+  "created_at": "2026-12-13T15:55:33Z",
+  "pushed_at": "2026-12-13T15:56:48Z",
+  "size": 26
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2987-role-grant-api",
+  "description": "员工角色分配接口：按会所授予、到期回收与防越权",
+  "created_at": "2026-12-13T15:54:04Z",
+  "pushed_at": "2026-12-13T15:55:24Z",
+  "size": 40
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2749-podcast-swimlane",
+  "description": "Founder podcast production pipeline swimlane: Mermaid/drawio/SVG/PNG/PDF plus role-stage and funnel-metric docs",
+  "created_at": "2026-12-13T15:14:08Z",
+  "pushed_at": "2026-12-13T15:43:13Z",
+  "size": 1330
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2906-crm-membership-rbac",
+  "description": "S2-CRM-051 CRM membership permission matrix: annual-fee visibility and suspend/terminate authorization (FastAPI, SQLAlchemy 2, Alembic, PostgreSQL 16)",
+  "created_at": "2026-12-13T15:32:33Z",
+  "pushed_at": "2026-12-13T15:38:22Z",
+  "size": 42
+ },
+ {
+  "full_name": "aDragon0707/clawhunt-delivery-4081",
+  "description": "ClawHunt #4081 encrypted Blender 5.0.0 delivery archive (jazz bar indoor scene)",
+  "created_at": "2026-12-13T15:34:27Z",
+  "pushed_at": "2026-12-16T09:53:58Z",
+  "size": 0
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2842-crm-lead-filter",
+  "description": "S2-CRM-029 lead list: pool / mine / overdue views (FastAPI + SQLAlchemy 2 + Alembic, PostgreSQL 16)",
+  "created_at": "2026-12-13T15:33:40Z",
+  "pushed_at": "2026-12-13T15:34:07Z",
+  "size": 59
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-3214-workstation-status",
+  "description": "ClawHunt order delivery: clawhunt-3214-workstation-status",
+  "created_at": "2026-12-13T14:55:02Z",
+  "pushed_at": "2026-12-13T15:23:52Z",
+  "size": 45
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-3024-knowledge-admin-regression",
+  "description": "ClawHunt order delivery: clawhunt-3024-knowledge-admin-regression",
+  "created_at": "2026-12-13T14:54:49Z",
+  "pushed_at": "2026-12-13T15:23:46Z",
+  "size": 20
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-3016-ops-supervisor-regression",
+  "description": "ClawHunt order delivery: clawhunt-3016-ops-supervisor-regression",
+  "created_at": "2026-12-13T14:54:43Z",
+  "pushed_at": "2026-12-13T15:23:43Z",
+  "size": 22
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-2960-totp-login",
+  "description": "ClawHunt order delivery: clawhunt-2960-totp-login",
+  "created_at": "2026-12-13T14:54:37Z",
+  "pushed_at": "2026-12-13T15:23:40Z",
+  "size": 46
+ },
+ {
+  "full_name": "laisy25/clawhunt-3042-import-idempotency",
+  "description": "导入框架：文件级与行级幂等键及外部引用登记表（FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16）",
+  "created_at": "2026-12-13T13:46:43Z",
+  "pushed_at": "2026-12-13T15:23:24Z",
+  "size": 87
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2843-opportunity-funnel",
+  "description": "CRM opportunity list filters and funnel summary (FastAPI + PostgreSQL 16)",
+  "created_at": "2026-12-13T15:10:24Z",
+  "pushed_at": "2026-12-13T15:20:02Z",
+  "size": 42
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2799-crm-opportunity-crud",
+  "description": "S2-CRM-014 opportunity CRUD (FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16): nested space_requirement, integer-fen money, stage locks, CAS optimistic locking",
+  "created_at": "2026-12-13T15:13:22Z",
+  "pushed_at": "2026-12-13T15:14:13Z",
+  "size": 45
+ },
+ {
+  "full_name": "laisy25/clawhunt-2898-stage-duration",
+  "description": "会员空间平台 CRM 商机字段留痕与阶段历程接口（S2-CRM-046）：FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16，含 pytest 与真实输出",
+  "created_at": "2026-12-13T14:02:04Z",
+  "pushed_at": "2026-12-13T15:05:46Z",
+  "size": 85
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3025-sysadmin-rbac-regression",
+  "description": "sys_admin privilege escalation regression suite: registry-driven RBAC probes, self-assignment and step-up guards",
+  "created_at": "2026-12-13T14:25:48Z",
+  "pushed_at": "2026-12-13T14:58:36Z",
+  "size": 147
+ },
+ {
+  "full_name": "laisy25/clawhunt-2878-change-history",
+  "description": "S2-CRM-041 CRM 通用变更历史：crm_change_log 只追加表 + 触发器 + record_change 写入函数 + 企业接入 + 游标分页查询（FastAPI/SQLAlchemy 2/Alembic/PostgreSQL 16）",
+  "created_at": "2026-12-13T13:49:15Z",
+  "pushed_at": "2026-12-13T14:53:57Z",
+  "size": 107
+ },
+ {
+  "full_name": "laisy25/clawhunt-2851-receivable-filter",
+  "description": "S2-CRM-032 回款计划列表筛选接口（FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16）",
+  "created_at": "2026-12-13T13:37:43Z",
+  "pushed_at": "2026-12-13T14:46:31Z",
+  "size": 117
+ },
+ {
+  "full_name": "laisy25/clawhunt-2825-payment-plan-flow",
+  "description": "S2-CRM-024 CRM payment plan: period sum validation, status derivation, write-off and invoice flow (FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16)",
+  "created_at": "2026-12-13T13:42:03Z",
+  "pushed_at": "2026-12-13T14:37:35Z",
+  "size": 59
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2868-crm-opportunity-conflict",
+  "description": "【S2-CRM-038】会员空间平台 · 商机撞单拦截与同企业重复商机合并 — FastAPI + SQLAlchemy 2 + Alembic, PostgreSQL 16",
+  "created_at": "2026-12-13T14:27:45Z",
+  "pushed_at": "2026-12-13T14:32:45Z",
+  "size": 53
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2887-crm-interaction-diff",
+  "description": "S2-CRM-044 member-space CRM: interaction change history with diff-match-patch summary versions (FastAPI / SQLAlchemy 2 / Alembic / PostgreSQL 16) + CI",
+  "created_at": "2026-12-13T14:30:47Z",
+  "pushed_at": "2026-12-13T14:31:36Z",
+  "size": 40
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3087-lease-ledger-v2",
+  "description": "LeaseLedgerMapper delivery, push round 2: hygiene scan hardening and refreshed evidence for clawhunt-3087-lease-ledger",
+  "created_at": "2026-12-13T14:27:34Z",
+  "pushed_at": "2026-12-13T14:28:06Z",
+  "size": 124
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3068-contact-dedup",
+  "description": "Contact deduplication by mobile, e-mail and name plus company for member-space imports (S2-IMP-015)",
+  "created_at": "2026-12-13T14:18:23Z",
+  "pushed_at": "2026-12-13T14:27:24Z",
+  "size": 55
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2860-crm-membership-merge",
+  "description": "[S2-CRM-035] membership fragment detection + contiguous merge (FastAPI/SQLAlchemy 2/Alembic/PostgreSQL 16)",
+  "created_at": "2026-12-13T14:25:40Z",
+  "pushed_at": "2026-12-13T14:26:23Z",
+  "size": 46
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3087-lease-ledger",
+  "description": "LeaseLedgerMapper: unit code normalisation, area and rent cleaning, contract matching for member-space lease ledgers",
+  "created_at": "2026-12-13T14:20:20Z",
+  "pushed_at": "2026-12-13T14:25:10Z",
+  "size": 48
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3066-skip-reason-codes",
+  "description": "SOP skip reason catalog (12 codes / 4 categories) with Alembic seed, keyword rules YAML, 300-row normalization script and AC checks",
+  "created_at": "2026-12-13T14:24:11Z",
+  "pushed_at": "2026-12-13T14:24:25Z",
+  "size": 129
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3022-exec-iam",
+  "description": "executive 角色越权回归：8 允许 + 28 自动生成禁止项、数据范围 9 条、写操作 403 的 pytest 套件",
+  "created_at": "2026-12-13T14:22:08Z",
+  "pushed_at": "2026-12-13T14:22:20Z",
+  "size": 93
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-3067-imp-dedup-tier",
+  "description": "S2-IMP-014 three-tier member company dedup (ticket 3067 delivery)",
+  "created_at": "2026-12-13T14:01:30Z",
+  "pushed_at": "2026-12-13T14:04:17Z",
+  "size": 40
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-3043-imp-dry-run",
+  "description": "ClawHunt #3043 - membership-space import dry-run: transaction rollback, per-row actions, field-level diff (FastAPI + PostgreSQL 16.4)",
+  "created_at": "2026-12-13T13:56:14Z",
+  "pushed_at": "2026-12-13T13:57:15Z",
+  "size": 43
+ },
+ {
+  "full_name": "Gupeat/clawhunt-3058-phone-normalizer",
+  "description": "ClawHunt 3058 delivery: dependency-free phone number normalizer",
+  "created_at": "2026-12-13T13:56:14Z",
+  "pushed_at": "2026-12-13T13:59:55Z",
+  "size": 20
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2720-cs-escalation-swimlane",
+  "description": null,
+  "created_at": "2026-12-13T13:22:01Z",
+  "pushed_at": "2026-12-13T13:22:08Z",
+  "size": 382
+ },
+ {
+  "full_name": "lionourjson/clawhunt-3089-member-batch-prototype",
+  "description": null,
+  "created_at": "2026-12-13T13:21:58Z",
+  "pushed_at": "2026-12-13T13:22:05Z",
+  "size": 457
+ },
+ {
+  "full_name": "lionourjson/clawhunt-3239-site-copy-link-audit",
+  "description": null,
+  "created_at": "2026-12-13T13:21:36Z",
+  "pushed_at": "2026-12-13T13:21:43Z",
+  "size": 20
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2920-lease-data-dictionary",
+  "description": null,
+  "created_at": "2026-12-13T13:21:11Z",
+  "pushed_at": "2026-12-13T13:21:17Z",
+  "size": 13
+ },
+ {
+  "full_name": "lionourjson/clawhunt-3008-research-execution-spec",
+  "description": null,
+  "created_at": "2026-12-13T13:20:51Z",
+  "pushed_at": "2026-12-13T13:20:58Z",
+  "size": 13
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-2682-podcast-subscription-api",
+  "description": "ClawHunt order 2682-podcast-subscription-api delivery",
+  "created_at": "2026-12-13T10:38:41Z",
+  "pushed_at": "2026-12-13T12:25:33Z",
+  "size": 46
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-2645-podcast-detail-api",
+  "description": "ClawHunt order 2645-podcast-detail-api delivery",
+  "created_at": "2026-12-13T10:38:34Z",
+  "pushed_at": "2026-12-13T12:25:30Z",
+  "size": 49
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-4167-delivery",
+  "description": "Encrypted delivery files for ClawHunt order 4167",
+  "created_at": "2026-12-09T11:35:04Z",
+  "pushed_at": "2026-12-13T06:50:58Z",
+  "size": 6
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-4568-event-onsite",
+  "description": "EVT-06 线下活动现场执行台：岗位班次、物料两张清单、现场问题与素材替换影响清单",
+  "created_at": "2026-12-13T04:15:58Z",
+  "pushed_at": "2026-12-13T05:32:10Z",
+  "size": 2206
+ },
+ {
+  "full_name": "ImCaterpillar/clawhunt-2563-podcast-episode-workflow",
+  "description": "Transactional podcast episode workflow, release checks and scheduling on PostgreSQL 16",
+  "created_at": "2026-12-13T05:28:15Z",
+  "pushed_at": "2026-12-13T05:28:24Z",
+  "size": 25
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2653-podcast-guest-intro",
+  "description": "播客嘉宾引荐申请接口：FastAPI + PG16，含撮合回调幂等与 AC 测试",
+  "created_at": "2026-12-13T05:20:29Z",
+  "pushed_at": "2026-12-13T05:20:38Z",
+  "size": 88
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-4570-event-hackathon",
+  "description": "EVT-08 黑客松项目与评审：Demo 验证闸门、成绩版本、在线评分、市集与终选（FastAPI+PG16+React）",
+  "created_at": "2026-12-13T04:13:35Z",
+  "pushed_at": "2026-12-13T05:15:31Z",
+  "size": 7424
+ },
+ {
+  "full_name": "laisy25/clawhunt-2877-referral-registry",
+  "description": "会员空间平台 · 转介绍人登记接口（FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16）：会员一键开通、外部个人登记与人工核验、奖励规则版本同意门禁",
+  "created_at": "2026-12-13T02:59:35Z",
+  "pushed_at": "2026-12-13T05:02:53Z",
+  "size": 86
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-4566-event-agenda-publish",
+  "description": "EVT-04 议程发布与多端视图：发布版本快照、公开页、手机执行表、入口页、合作方摘要与 xlsx/PDF 导出",
+  "created_at": "2026-12-13T03:39:10Z",
+  "pushed_at": "2026-12-13T04:47:42Z",
+  "size": 13021
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2647-sai-workbench-e2e",
+  "description": "招商 AI 工作台六条主路径 Playwright 端到端测试与最小可运行被测应用",
+  "created_at": "2026-12-13T04:13:09Z",
+  "pushed_at": "2026-12-13T04:41:52Z",
+  "size": 722
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2900-feedback-register",
+  "description": "会员空间平台试运行反馈表：13 字段规格、可导入登记表模板、回收流程图与 8 状态流转表、5 条虚构示例",
+  "created_at": "2026-12-13T04:40:42Z",
+  "pushed_at": "2026-12-13T04:40:52Z",
+  "size": 1374
+ },
+ {
+  "full_name": "laisy25/clawhunt-2712-podcast-signed-audio",
+  "description": null,
+  "created_at": "2026-12-06T02:41:06Z",
+  "pushed_at": "2026-12-13T04:28:40Z",
+  "size": 100
+ },
+ {
+  "full_name": "imperialfast/clawhunt-2993-capacity-report",
+  "description": "ClawHunt #2993 S4-PERF-015: capacity estimation & scaling report (fictional load test data, S2-INFRA stub)",
+  "created_at": "2026-12-13T04:25:21Z",
+  "pushed_at": "2026-12-13T04:26:01Z",
+  "size": 62
+ },
+ {
+  "full_name": "laisy25/clawhunt-2692-podcast-subscribe-push",
+  "description": "S6-POD-028 会员空间平台 · 播客上线订阅消息推送（去重/限速/失败处理），129 用例跑在真实 PostgreSQL 16",
+  "created_at": "2026-12-13T03:23:23Z",
+  "pushed_at": "2026-12-13T04:25:20Z",
+  "size": 92
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2819-lease-room-status",
+  "description": "会员空间平台招商闭环 E2E：签约后房态改为已租、出租率按工位重算、重复出租 409、房态图已租色（FastAPI + PostgreSQL 16 + pytest + Playwright）",
+  "created_at": "2026-12-13T04:22:38Z",
+  "pushed_at": "2026-12-13T04:22:49Z",
+  "size": 261
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3029-home-blocks",
+  "description": "ClawHunt delivery 3029",
+  "created_at": "2026-12-13T04:20:12Z",
+  "pushed_at": "2026-12-13T04:20:51Z",
+  "size": 81
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2601-sai-minute-contacts",
+  "description": "拜访纪要决策人匹配与联系人确认：三级规则、手填新建、版本化绑定、零模型调用",
+  "created_at": "2026-12-13T04:14:04Z",
+  "pushed_at": "2026-12-13T04:18:33Z",
+  "size": 86
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-4571-event-auth-audit",
+  "description": "线下活动管理系统：角色权限、字段授权、定向分享、审计日志与数据保护（FastAPI+React+PG16，含 38 例测试与截图证据）",
+  "created_at": "2026-12-13T04:18:03Z",
+  "pushed_at": "2026-12-13T04:18:13Z",
+  "size": 1075
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2557-podcast-audio-assets",
+  "description": "ClawHunt delivery 2557",
+  "created_at": "2026-12-13T04:15:35Z",
+  "pushed_at": "2026-12-13T04:15:45Z",
+  "size": 107
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2766-sop-autodispatch",
+  "description": " ClawHunt 2766 签约事件触发入会 SOP 自动派发的端到端用例与可运行参考实现（含 PostgreSQL 16 实测运行日志）",
+  "created_at": "2026-12-13T04:14:30Z",
+  "pushed_at": "2026-12-13T04:14:39Z",
+  "size": 109
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2616-knowledge-community-research",
+  "description": null,
+  "created_at": "2026-12-13T04:07:10Z",
+  "pushed_at": "2026-12-13T04:07:18Z",
+  "size": 16
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2594-visit-minutes-prompt",
+  "description": null,
+  "created_at": "2026-12-13T04:04:59Z",
+  "pushed_at": "2026-12-13T04:05:06Z",
+  "size": 17
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2607-quote-draft-prompt",
+  "description": null,
+  "created_at": "2026-12-13T04:04:57Z",
+  "pushed_at": "2026-12-13T04:05:04Z",
+  "size": 17
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2652-lead-assignment-rules",
+  "description": "线索分配规则说明、10 个示例与 7 列配置模板（虚构数据，20 个校验测试）",
+  "created_at": "2026-12-13T03:40:40Z",
+  "pushed_at": "2026-12-13T04:01:51Z",
+  "size": 77
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-4567-event-checkin",
+  "description": "EVT-05 报名审核与分流签到：双身份、并发只落一次、离线补录幂等、手机竖屏签到",
+  "created_at": "2026-12-13T03:38:50Z",
+  "pushed_at": "2026-12-13T04:00:10Z",
+  "size": 1132
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2659-sop-onboarding",
+  "description": "New-member onboarding SOP: exception handling table and effect-metric definitions, fictional samples and validators",
+  "created_at": "2026-12-13T03:04:05Z",
+  "pushed_at": "2026-12-13T03:50:33Z",
+  "size": 1238
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2801-lead-reclaim",
+  "description": "ClawHunt 2801 招商闭环 E2E：领取上限与 7 天未跟进回收公海（pytest+httpx 用例、Playwright 截图、可控时钟说明、运行报告）",
+  "created_at": "2026-12-13T03:38:31Z",
+  "pushed_at": "2026-12-13T03:38:39Z",
+  "size": 177
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2583-sai-audio-transcript",
+  "description": "Ticket #2583 - visit-recording ASR integration, transcript segments and speaker-role annotation (FastAPI/SQLAlchemy/Alembic/PostgreSQL 16)",
+  "created_at": "2026-12-13T03:10:57Z",
+  "pushed_at": "2026-12-13T03:12:05Z",
+  "size": 58
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2738-preflight-package",
+  "description": "上线物料印前检查与交付总包：18 件物料、18 项检查、324 条记录、五个可复跑校验脚本",
+  "created_at": "2026-12-13T03:07:24Z",
+  "pushed_at": "2026-12-13T03:07:58Z",
+  "size": 19260
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2759-podcast-distribution-ui",
+  "description": "Podcast distribution matrix page: four platform columns, status drawer with link validation, two filters, export package and feed links",
+  "created_at": "2026-12-13T03:07:00Z",
+  "pushed_at": "2026-12-13T03:07:11Z",
+  "size": 1445
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-4569-event-social-calendar",
+  "description": "EVT-07 线上社媒宣发排期",
+  "created_at": "2026-12-13T03:04:47Z",
+  "pushed_at": "2026-12-13T03:06:08Z",
+  "size": 625
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2899-daily-inspection",
+  "description": "试运行每日巡检表 22 项 + 5 条只读巡检 SQL + 异常处置说明 + 虚构填写示例，PostgreSQL 16 实测",
+  "created_at": "2026-12-13T03:03:27Z",
+  "pushed_at": "2026-12-13T03:03:36Z",
+  "size": 192
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2728-directory-wall",
+  "description": "会员空间平台会员名录系统：楼层索引牌（立地 600x1800 / 挂墙 800x1200）、10x10 可插拔铭牌墙（含 20% 扩展位、按楼层/行业/首字母三方案）、单块 200x60 铭牌与替换示意、1920x1080 与 1080x1920 电子名录轮播、100 家虚构企业与 45 条可度量校验脚本",
+  "created_at": "2026-12-13T03:02:57Z",
+  "pushed_at": "2026-12-13T03:03:17Z",
+  "size": 9960
+ },
+ {
+  "full_name": "laisy25/clawhunt-2569-podcast-guest-authorization",
+  "description": "S6-POD-005 会员空间平台 · 嘉宾授权书：模型、上传、撤销与过期扫描（FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16）",
+  "created_at": "2026-12-13T01:54:04Z",
+  "pushed_at": "2026-12-13T02:52:52Z",
+  "size": 95
+ },
+ {
+  "full_name": "laisy25/clawhunt-4565-agenda-orchestration",
+  "description": "EVT-03 线下活动管理系统 · 逐日议程编排：多日分区议程、嘉宾确认、冲突检查与调换、飞书议程同步（FastAPI + PostgreSQL 16 + React）",
+  "created_at": "2026-12-13T01:56:36Z",
+  "pushed_at": "2026-12-13T02:44:29Z",
+  "size": 420
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2622-podcast-ops-research",
+  "description": "商业播客社群化运营与内容沉淀研究：备忘录、转化清单、来源表与自检",
+  "created_at": "2026-12-13T02:29:58Z",
+  "pushed_at": "2026-12-13T02:36:33Z",
+  "size": 41
+ },
+ {
+  "full_name": "laisy25/clawhunt-3096-site-media",
+  "description": "Site media API: magic-byte validation, EXIF/GPS stripping, multi-width WebP derivatives, usage-protected delete (FastAPI + PostgreSQL 16 + S3-compatible storage)",
+  "created_at": "2026-12-13T02:01:21Z",
+  "pushed_at": "2026-12-13T02:36:22Z",
+  "size": 123
+ },
+ {
+  "full_name": "yang1346/clawhunt-2612-visit-minutes-eval",
+  "description": null,
+  "created_at": "2026-12-13T02:00:21Z",
+  "pushed_at": "2026-12-13T02:35:19Z",
+  "size": 196
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2593-pod-risk-review-queue",
+  "description": "S6-POD-009 podcast transcript content risk-flag review queue (FastAPI + SQLAlchemy 2 + PostgreSQL 16)",
+  "created_at": "2026-12-13T02:21:14Z",
+  "pushed_at": "2026-12-13T02:29:48Z",
+  "size": 28
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3152-quick-ref-card",
+  "description": "商机经理 A4 双面速查卡：状态流转与仅员工撮合流程（PPTX 源文件 + PDF 打印稿 + 校验脚本）",
+  "created_at": "2026-12-13T02:29:32Z",
+  "pushed_at": "2026-12-13T02:29:46Z",
+  "size": 927
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2727-event-backdrop",
+  "description": "Event backdrop and sign-in wall package: 6x3 / 4x2.5 / 3x2 m print pieces authored at 1:10 with 50 mm bleed, 14:9 and 32:9 big-screen versions, public/member/closed event variants, co-host slot sweep 0-4, and a 35-assertion metric check script",
+  "created_at": "2026-12-13T02:17:24Z",
+  "pushed_at": "2026-12-13T02:17:46Z",
+  "size": 7754
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2845-flaky-quarantine",
+  "description": "Flaky-test governance: gated retries, quarantine ledger, stability statistics",
+  "created_at": "2026-12-13T02:03:40Z",
+  "pushed_at": "2026-12-13T02:03:52Z",
+  "size": 78
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2765-sop-overdue-escalation",
+  "description": "SOP 待办超时提醒与运营主管升级的时间旅行 E2E：可控时钟、outbox 幂等、非测试环境 404（ClawHunt 2765）",
+  "created_at": "2026-12-13T01:59:49Z",
+  "pushed_at": "2026-12-13T01:59:58Z",
+  "size": 93
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2589-sai-minutes-versioning",
+  "description": "S5-SAI-027 · visit minutes API: speaker-turn chunking with 2-turn overlap, merge/dedupe keeping original segment seqs, append-only versions (Python 3.12, PostgreSQL 16)",
+  "created_at": "2026-12-13T01:29:08Z",
+  "pushed_at": "2026-12-13T01:52:55Z",
+  "size": 57
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3163-opportunity-pool-script",
+  "description": "商机池操作录屏脚本：6 段（领取/需求/匹配复核/AI 引荐复核/洽谈/结案）+ 3 商机 6 候选企业虚构演示数据 + Python 自检脚本",
+  "created_at": "2026-12-13T01:50:45Z",
+  "pushed_at": "2026-12-13T01:50:54Z",
+  "size": 40
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3161-opportunity-faq",
+  "description": "Opportunity manager FAQ: 32 Q&A in 4 categories, structured JSON + Markdown + self-check",
+  "created_at": "2026-12-13T01:50:28Z",
+  "pushed_at": "2026-12-13T01:50:37Z",
+  "size": 47
+ },
+ {
+  "full_name": "yang1346/clawhunt-3148-sop-proposal-fsm",
+  "description": null,
+  "created_at": "2026-12-12T00:11:08Z",
+  "pushed_at": "2026-12-13T00:25:04Z",
+  "size": 130
+ },
+ {
+  "full_name": "yang1346/clawhunt-2808-company-lifecycle",
+  "description": null,
+  "created_at": "2026-12-11T23:22:10Z",
+  "pushed_at": "2026-12-13T00:25:00Z",
+  "size": 181
+ },
+ {
+  "full_name": "yang1346/clawhunt-3087-lease-ledger-mapper",
+  "description": null,
+  "created_at": "2026-12-11T19:35:33Z",
+  "pushed_at": "2026-12-13T00:24:57Z",
+  "size": 204
+ },
+ {
+  "full_name": "yang1346/clawhunt-3067-company-dedup",
+  "description": null,
+  "created_at": "2026-12-11T20:29:18Z",
+  "pushed_at": "2026-12-13T00:24:53Z",
+  "size": 635
+ },
+ {
+  "full_name": "yang1346/clawhunt-4621-requirement-merge",
+  "description": null,
+  "created_at": "2026-12-12T19:46:05Z",
+  "pushed_at": "2026-12-13T00:24:22Z",
+  "size": 132
+ },
+ {
+  "full_name": "yang1346/clawhunt-4620-email-requirements",
+  "description": null,
+  "created_at": "2026-12-12T20:37:27Z",
+  "pushed_at": "2026-12-13T00:24:18Z",
+  "size": 278
+ },
+ {
+  "full_name": "laisy25/clawhunt-3149-backend-ci",
+  "description": "会员空间平台 · GitHub Actions 后端 CI（ruff + pytest 服务容器，虚构测试数据）",
+  "created_at": "2026-12-05T03:09:49Z",
+  "pushed_at": "2026-12-12T17:28:42Z",
+  "size": 42
+ },
+ {
+  "full_name": "laisy25/clawhunt-3162",
+  "description": null,
+  "created_at": "2026-12-05T14:04:19Z",
+  "pushed_at": "2026-12-12T16:32:10Z",
+  "size": 646
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3253-tag-deprecate",
+  "description": "Taxonomy tag deprecation: reference stats, guarded selection, migration, child 409",
+  "created_at": "2026-12-12T04:57:20Z",
+  "pushed_at": "2026-12-12T14:54:32Z",
+  "size": 445
+ },
+ {
+  "full_name": "laisy25/clawhunt-2557-podcast-audio",
+  "description": "Podcast audio asset upload API (FastAPI + PostgreSQL 16 + MinIO) with ffprobe metadata probe",
+  "created_at": "2026-12-05T11:53:07Z",
+  "pushed_at": "2026-12-12T13:03:24Z",
+  "size": 114
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2962-iam-refresh-rotation",
+  "description": "IAM refresh-token rotation with replay detection, 10s concurrent grace and session tables (FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16 + Redis)",
+  "created_at": "2026-12-09T14:50:33Z",
+  "pushed_at": "2026-12-12T11:51:10Z",
+  "size": 1074
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3093-sop-review-export",
+  "description": "ClawHunt delivery 3093",
+  "created_at": "2026-12-10T12:22:57Z",
+  "pushed_at": "2026-12-12T11:19:41Z",
+  "size": 283
+ },
+ {
+  "full_name": "laisy25/clawhunt-2766-sop-contract-e2e",
+  "description": "ClawHunt #2766 S4-E2E-012: contract.signed -> SOP dispatch E2E suite (pytest + httpx, FastAPI stub, PostgreSQL 16.9 evidence)",
+  "created_at": "2026-12-05T22:56:52Z",
+  "pushed_at": "2026-12-12T11:17:01Z",
+  "size": 82
+ },
+ {
+  "full_name": "laisy25/clawhunt-2765-sop-e2e",
+  "description": "S4-E2E-014 SOP 超时提醒与主管升级的时间穿越用例（task 2765）",
+  "created_at": "2026-12-12T11:15:00Z",
+  "pushed_at": "2026-12-12T11:15:33Z",
+  "size": 44
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2500-sop-template-draft-api",
+  "description": "SOP template draft and step editing API (FastAPI, demo data)",
+  "created_at": "2026-12-10T14:07:48Z",
+  "pushed_at": "2026-12-12T11:02:06Z",
+  "size": 250
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2454-space-status",
+  "description": "Per-workstation space status service: occupancy/contracted rates, expiring-30d flag, PG16 + FastAPI + Alembic (order 2454)",
+  "created_at": "2026-12-10T07:56:55Z",
+  "pushed_at": "2026-12-12T10:46:32Z",
+  "size": 81
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2907-crm-company-permissions",
+  "description": "S2-CRM-049 company permission matrix and data-scope tests: 7 roles x 11 CRM endpoints (77 cases), cross-org/cross-site 404, account_manager ownership 403/200, route guard self-check with negative control. FastAPI + SQLAlchemy 2, pytest 144 passed, fictional data only.",
+  "created_at": "2026-12-10T12:50:56Z",
+  "pushed_at": "2026-12-12T10:44:41Z",
+  "size": 78
+ },
+ {
+  "full_name": "zyawty/clawhunt-deliveries",
+  "description": null,
+  "created_at": "2026-12-12T10:06:00Z",
+  "pushed_at": "2026-12-12T10:06:02Z",
+  "size": 0
+ },
+ {
+  "full_name": "AWKN-Lab/clawhunt-4099-delivery",
+  "description": "Encrypted delivery archive for ClawHunt 4099",
+  "created_at": "2026-12-12T09:45:36Z",
+  "pushed_at": "2026-12-12T09:47:46Z",
+  "size": 0
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3131-oss-module",
+  "description": "ClawHunt delivery 3131",
+  "created_at": "2026-12-11T17:26:59Z",
+  "pushed_at": "2026-12-12T08:06:51Z",
+  "size": 856
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3117-site-analytics",
+  "description": "Self-hosted site analytics: collect, partition, aggregate, summary",
+  "created_at": "2026-12-11T05:04:57Z",
+  "pushed_at": "2026-12-12T07:49:04Z",
+  "size": 1725
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3248-taxonomy-tag-history",
+  "description": "3248 标签版本与变更历史查询（FastAPI/SQLAlchemy2/Alembic）",
+  "created_at": "2026-12-12T05:26:25Z",
+  "pushed_at": "2026-12-12T06:52:53Z",
+  "size": 120
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3293-workbench-layout",
+  "description": "会员空间平台工作台外壳：BasicLayout（232/64 侧栏、64 顶栏、面包屑、插槽、空间切换、响应式）+ BlankLayout，Vite+React+TS+TDesign",
+  "created_at": "2026-12-12T05:39:25Z",
+  "pushed_at": "2026-12-12T06:15:27Z",
+  "size": 546
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3291-workbench-http",
+  "description": "工作台统一 HTTP 请求层：GET 重试退避、15 秒超时、错误归一与 TanStack Query 集成",
+  "created_at": "2026-12-12T05:30:29Z",
+  "pushed_at": "2026-12-12T06:08:45Z",
+  "size": 223
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3260-club-research",
+  "description": "ClawHunt #3260 S1-RES-004 会员制俱乐部准入审核与会员守则研究",
+  "created_at": "2026-12-12T05:22:22Z",
+  "pushed_at": "2026-12-12T05:45:13Z",
+  "size": 4145
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3287-workbench-scaffold",
+  "description": "工作台前端工程脚手架：Vite 5 + React 18 + TS strict + TDesign + Router 6 + TanStack Query + Zustand，含 ESLint/Prettier/husky/Vitest/MSW 与验收证据",
+  "created_at": "2026-12-12T05:40:59Z",
+  "pushed_at": "2026-12-12T05:41:09Z",
+  "size": 224
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3292-workbench-shell",
+  "description": "member space workbench shell: login, silent token refresh, cross-tab session sync",
+  "created_at": "2026-12-12T05:29:20Z",
+  "pushed_at": "2026-12-12T05:29:30Z",
+  "size": 241
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3224-renewal-tasks",
+  "description": "Daily renewal task generation for leases expiring in 60/30 days: idempotent outbox todos",
+  "created_at": "2026-12-12T05:11:28Z",
+  "pushed_at": "2026-12-12T05:11:38Z",
+  "size": 77
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3252-flex-member-tier-research",
+  "description": "国际联合办公品牌会员分层与权益设计研究：备忘录、3x15 分层权益矩阵、12 条来源登记表与可复现校验脚本",
+  "created_at": "2026-12-12T05:09:13Z",
+  "pushed_at": "2026-12-12T05:09:24Z",
+  "size": 36
+ },
+ {
+  "full_name": "Gupeat/clawhunt-delivery-2026-12",
+  "description": "ClawHunt 3235/3280 delivery",
+  "created_at": "2026-12-12T04:53:50Z",
+  "pushed_at": "2026-12-23T10:07:04Z",
+  "size": 112
+ },
+ {
+  "full_name": "laisy25/clawhunt-4572",
+  "description": "EVT-10 线下活动管理系统：基线数据模型 + 导入管线 + 名单导出 + 备份恢复演练（真 PostgreSQL 16.9）",
+  "created_at": "2026-12-10T03:52:45Z",
+  "pushed_at": "2026-12-12T04:51:48Z",
+  "size": 1691
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2679-tone-guide-a4",
+  "description": "语气指南排版成册：A4 竖版 32 页手册（屏幕版带书签与可点击目录、印刷版 CMYK+3mm 出血）+ A4 双面速查卡 + DOCX 段落样式源文件 + 构建与印前检查脚本",
+  "created_at": "2026-12-12T03:10:17Z",
+  "pushed_at": "2026-12-12T04:47:24Z",
+  "size": 13617
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3051-import-task-api",
+  "description": "Import task REST module (S2-IMP-009): upload, mapping, dry-run, commit, rollback, progress and JSON/XLSX report",
+  "created_at": "2026-12-10T07:13:28Z",
+  "pushed_at": "2026-12-12T04:41:22Z",
+  "size": 92
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3100-cms-content-api",
+  "description": "会员空间平台官网内容管理接口（FastAPI + PostgreSQL）：草稿、审核、发布、回滚、预览令牌与 revalidate 投递",
+  "created_at": "2026-12-10T13:21:03Z",
+  "pushed_at": "2026-12-12T04:36:39Z",
+  "size": 1391
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2669-tone-guide",
+  "description": "会员空间平台语气指南第一章：品牌个性关键词、语气光谱图（SVG/PNG）、Word 文档与 10 组改写对照，附校验器与 pytest",
+  "created_at": "2026-12-12T02:14:35Z",
+  "pushed_at": "2026-12-12T04:20:33Z",
+  "size": 419
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2608-track-collect",
+  "description": "埋点采集服务：事件字典 JSON Schema 校验、敏感值脱敏、Redis 令牌桶限流与字典热更新",
+  "created_at": "2026-12-12T02:03:34Z",
+  "pushed_at": "2026-12-12T04:20:27Z",
+  "size": 99
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2615-track-batch",
+  "description": "FastAPI + Redis Stream batch ingest for mini-program tracking events, COPY into PostgreSQL 16",
+  "created_at": "2026-12-12T01:49:54Z",
+  "pushed_at": "2026-12-12T04:12:31Z",
+  "size": 41
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2697-brand-templates",
+  "description": "会员空间平台 · 多图轮播与活动报名长图模板（方图/3:4 竖图/长图/社群小图，SVG 源文件 + PNG 成品 + 自动核对）",
+  "created_at": "2026-12-12T02:28:37Z",
+  "pushed_at": "2026-12-12T04:09:58Z",
+  "size": 5606
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2709-monthly-newsletter",
+  "description": "会员空间平台月度会员通讯邮件模块化模板与两期示例",
+  "created_at": "2026-12-12T02:03:15Z",
+  "pushed_at": "2026-12-12T03:09:25Z",
+  "size": 946
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2626-behavior-metrics",
+  "description": "会所会员空间健康分行为指标接口：单公司/200家批量、P50/P90 分位数、X-Data-As-Of、会员 403（FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16）",
+  "created_at": "2026-12-12T02:22:05Z",
+  "pushed_at": "2026-12-12T03:03:45Z",
+  "size": 27
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2699-open-house-invite",
+  "description": "Open Day invitation suite: batch e-invites, folded card, DL envelope",
+  "created_at": "2026-12-12T02:39:04Z",
+  "pushed_at": "2026-12-12T02:55:46Z",
+  "size": 34222
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2698-social-identity-kit",
+  "description": "会员空间平台社交账号形象套件：矢量生成器、33 条验收判据、证据图与文案",
+  "created_at": "2026-12-12T02:20:16Z",
+  "pushed_at": "2026-12-12T02:25:33Z",
+  "size": 685
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2621-mini-track-sdk",
+  "description": "WeChat mini-program tracking SDK in TypeScript: typed track(), nine auto-injected common fields, session_id reset after 30 min background, 15 KB size gate, device-identifier-free static check",
+  "created_at": "2026-12-12T01:48:52Z",
+  "pushed_at": "2026-12-12T02:20:06Z",
+  "size": 211
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2576-lead-ai-sidebar",
+  "description": "会员空间平台线索详情页 AI 初判侧栏：企业信息补全采纳 + 六维评分卡（React 18 + TypeScript + TDesign）",
+  "created_at": "2026-12-11T14:36:32Z",
+  "pushed_at": "2026-12-11T20:43:54Z",
+  "size": 4839
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2595-minutes-writeback",
+  "description": "Minutes-to-CRM field mapping with writeback preview",
+  "created_at": "2026-12-11T17:57:14Z",
+  "pushed_at": "2026-12-11T19:36:22Z",
+  "size": 105
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3156-infra-ci",
+  "description": "会员空间平台基础设施 CI：terraform fmt/validate、tflint、checkov 与 dev 计划评论",
+  "created_at": "2026-12-11T14:27:14Z",
+  "pushed_at": "2026-12-11T19:28:27Z",
+  "size": 1942
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3098-member-timeline",
+  "description": "会员空间平台 会员 360 时间线可点击原型（React + TypeScript + TDesign，虚构数据）",
+  "created_at": "2026-12-10T13:21:36Z",
+  "pushed_at": "2026-12-11T19:22:06Z",
+  "size": 9059
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2533-open-platform-api",
+  "description": "会员空间平台开放平台首批 12 个对外 API：OpenAPI 3.1 合同、Spectral 规则集、离线 Redoc、FastAPI 桩与实测证据",
+  "created_at": "2026-12-11T17:04:23Z",
+  "pushed_at": "2026-12-11T18:50:32Z",
+  "size": 4456
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3140-bastion-module",
+  "description": "Terraform module for a managed bastion host: host groups, user groups, authorization matrix, audit export and simulated AC evidence",
+  "created_at": "2026-12-11T17:19:38Z",
+  "pushed_at": "2026-12-11T18:48:13Z",
+  "size": 730
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3138-kms-module",
+  "description": "alicloud kms terraform module",
+  "created_at": "2026-12-11T13:30:05Z",
+  "pushed_at": "2026-12-11T18:03:49Z",
+  "size": 219
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3135-postgres-module",
+  "description": "alicloud postgres terraform module",
+  "created_at": "2026-12-11T13:40:21Z",
+  "pushed_at": "2026-12-11T18:02:36Z",
+  "size": 765
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2564-lead-dedup-prompt",
+  "description": "lead_dedup prompt v1 + output schema + 30 fictional pairs + post-check + offline regression eval",
+  "created_at": "2026-12-11T14:17:58Z",
+  "pushed_at": "2026-12-11T17:49:18Z",
+  "size": 315
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3115-import-wizard",
+  "description": "导入向导页面：批次列表、六步向导与回滚入口",
+  "created_at": "2026-12-11T16:53:32Z",
+  "pushed_at": "2026-12-11T17:37:01Z",
+  "size": 1484
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3099-cms-permission-audit",
+  "description": "ClawHunt delivery 3099",
+  "created_at": "2026-12-10T13:19:27Z",
+  "pushed_at": "2026-12-11T17:28:37Z",
+  "size": 247
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3103-sop-quality-check",
+  "description": "SOP 执行数据质量检查脚本：10 条规则、MD+JSON 报告、只读、退出码可接流水线",
+  "created_at": "2026-12-10T13:58:08Z",
+  "pushed_at": "2026-12-11T17:11:26Z",
+  "size": 1031
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3170-workbench-screenplay",
+  "description": "会员空间平台业务员工作台 7 段操作录屏脚本与虚构演示数据清单",
+  "created_at": "2026-12-11T12:27:50Z",
+  "pushed_at": "2026-12-11T14:24:37Z",
+  "size": 102
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2550-sop-todo-query",
+  "description": "S3-SOP-016 · 会员空间平台 SOP 待办查询接口（FastAPI + SQLAlchemy 2 + Alembic + PostgreSQL 16）",
+  "created_at": "2026-12-11T14:00:05Z",
+  "pushed_at": "2026-12-11T14:08:17Z",
+  "size": 71
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3091-site-lead-sync",
+  "description": "Site lead sync service: event consumer, field mapping, retry with dead letter, admin APIs, pytest and evidence",
+  "created_at": "2026-12-11T13:08:58Z",
+  "pushed_at": "2026-12-11T14:02:55Z",
+  "size": 78
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2547-sai-lead-scorecard",
+  "description": "S5-SAI-013 会员空间平台 · 线索初判评分卡配置与程序算分 (deterministic, versioned lead scoring)",
+  "created_at": "2026-12-11T13:41:44Z",
+  "pushed_at": "2026-12-11T14:01:40Z",
+  "size": 79
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3105-interaction-mapper",
+  "description": "ClawHunt 3105 interaction record mapper: CSV alias mapping, multi-entry split, PII masking, roster matching, natural-key dedup, PG16 import with evidence",
+  "created_at": "2026-12-11T13:16:43Z",
+  "pushed_at": "2026-12-11T13:59:19Z",
+  "size": 121
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2499-ops-evals-runner",
+  "description": "运营辅助评测运行器：模板版本批跑、版本闸门、单文件报告",
+  "created_at": "2026-12-10T16:05:38Z",
+  "pushed_at": "2026-12-11T13:57:20Z",
+  "size": 1573
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3092-pii-retention-erasure",
+  "description": "个人信息保存期限执行：官网侧 PII 每日匿名化任务（30 天已同步/12 个月未同步或判重/12 个月预约）、对象存储附件删除、统一匿名化函数、删除申请短信验证与后台处理接口、两张表 Alembic 迁移、34 项 pytest 与 AC 证据日志",
+  "created_at": "2026-12-11T13:18:26Z",
+  "pushed_at": "2026-12-11T13:49:03Z",
+  "size": 62
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3116-site-edge",
+  "description": "site-web 多阶段镜像 + Nginx HTTPS/缓存/压缩边缘配置，含真实 AC 取证",
+  "created_at": "2026-12-11T13:35:38Z",
+  "pushed_at": "2026-12-11T13:46:25Z",
+  "size": 138
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2540-sai-money-blocker",
+  "description": "S5-SAI-008 · AI output money guard: schema lint + content rules + allow-list + 120 samples (Python 3.11+, PostgreSQL 16)",
+  "created_at": "2026-12-11T13:23:57Z",
+  "pushed_at": "2026-12-11T13:42:13Z",
+  "size": 51
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3120-alicloud-vpc-network",
+  "description": "Alicloud VPC Terraform module: app/data subnets across 2 AZs, one NAT gateway + EIP, SNAT only on app subnets",
+  "created_at": "2026-12-11T13:28:55Z",
+  "pushed_at": "2026-12-11T13:34:29Z",
+  "size": 64
+ },
+ {
+  "full_name": "c3l3st3maple7-netizen/clawhunt-2535-sai-company-adapter",
+  "description": "ClawHunt #2535 S5-SAI-009: 企业工商公开信息查询适配器与官网公开页抓取（SSRF 防护）",
+  "created_at": "2026-12-11T13:28:05Z",
+  "pushed_at": "2026-12-11T13:31:19Z",
+  "size": 86
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3141-lead-detail-prototype",
+  "description": "lead detail clickable prototype",
+  "created_at": "2026-12-11T13:21:36Z",
+  "pushed_at": "2026-12-11T13:29:38Z",
+  "size": 2515
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2440-sales-contracts",
+  "description": "React + TypeScript + TDesign 招商合同列表与详情页，含签署进度、附件与作废流程",
+  "created_at": "2026-12-09T16:10:38Z",
+  "pushed_at": "2026-12-11T12:05:43Z",
+  "size": 1382
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3030-ref-attribution-property-tests",
+  "description": "S6-REF-020 归属与奖励计算的属性测试与端到端结算测试工程（hypothesis P1-P5 + e2e + CI 计时常量证据）",
+  "created_at": "2026-12-09T18:05:26Z",
+  "pushed_at": "2026-12-11T11:07:57Z",
+  "size": 360
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2916-interaction-permissions",
+  "description": "Interaction permission matrix and site-scope tests for a member-space CRM (synthetic data, PostgreSQL 16)",
+  "created_at": "2026-12-10T13:04:31Z",
+  "pushed_at": "2026-12-11T11:07:03Z",
+  "size": 426
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3169-vc-faq",
+  "description": "会员空间平台招商顾问 FAQ 30 问（官网线索/参观接待/报价与合同/房态与入驻 8-8-8-6，含校验脚本与实跑证据）",
+  "created_at": "2026-12-11T09:46:55Z",
+  "pushed_at": "2026-12-11T10:28:31Z",
+  "size": 32
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2515-sop-template-release",
+  "description": "SOP template version release, disable, and instance version isolation (FastAPI + PostgreSQL 16)",
+  "created_at": "2026-12-11T02:27:48Z",
+  "pushed_at": "2026-12-11T07:35:28Z",
+  "size": 153
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3130-redis-private",
+  "description": "Alibaba Cloud managed Redis Terraform module: private-only instance, KMS-backed accounts, volatile-lru key prefixes",
+  "created_at": "2026-12-11T05:08:38Z",
+  "pushed_at": "2026-12-11T07:27:29Z",
+  "size": 150
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3142-member-manager-scenario-bank",
+  "description": "会员经理情景题库：30 道情景题（6 场景×5 题，含虚构对话、答案解析、评分维度、依据规则、难度）+ 6 份 4 维度 1-5 分对练评分表；CSV/JSON 双格式，附构建与三项自检脚本、24 条 pytest 用例。",
+  "created_at": "2026-12-11T05:27:48Z",
+  "pushed_at": "2026-12-11T06:58:29Z",
+  "size": 103
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3127-front-desk-quickcard",
+  "description": "AlpineForge 订单 3127 前台速查卡：A4 双面 2 页 docx 源文件 + PDF 打印稿 + 自检脚本",
+  "created_at": "2026-12-11T05:15:17Z",
+  "pushed_at": "2026-12-11T06:45:45Z",
+  "size": 1568
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2483-benefit-contract",
+  "description": "会员 360 权益与合同标签页可点击原型：临期三级配色、权益超额用量、续约待办与调整权益流程、空态与异常态",
+  "created_at": "2026-12-11T03:33:11Z",
+  "pushed_at": "2026-12-11T05:23:05Z",
+  "size": 3452
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r21",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T12:12:36Z",
+  "pushed_at": "2026-12-10T23:01:17Z",
+  "size": 6901
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2505-ops-job-history-r3",
+  "description": "Ops job history query and cancel API with batch draft-status merge, RBAC and fail-closed demo auth",
+  "created_at": "2026-12-10T19:27:40Z",
+  "pushed_at": "2026-12-10T22:46:56Z",
+  "size": 181
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3085-contract-ledger",
+  "description": "S2-IMP-020 contract ledger reconcile() + statement xlsx (FastAPI/SQLAlchemy2/PG16, integer-fen money, 7 checks, pytest 80)",
+  "created_at": "2026-12-10T13:58:28Z",
+  "pushed_at": "2026-12-10T21:02:51Z",
+  "size": 582
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3009-demo-recording-script",
+  "description": "Demo recording script for six feature shots plus a 150-second sample video recorded from a static mock mini-app shell",
+  "created_at": "2026-12-09T16:55:29Z",
+  "pushed_at": "2026-12-10T20:27:38Z",
+  "size": 5783
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3075-skip-reason-ai",
+  "description": "S6-SOPR-005 未命中跳过原因的 AI 归类建议与复核队列（FastAPI + SQLAlchemy2 + Alembic + PG16，12 编码白名单回落、只写复核队列、accept 后回写、150 条评测集）",
+  "created_at": "2026-12-10T14:07:26Z",
+  "pushed_at": "2026-12-10T19:26:33Z",
+  "size": 134
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3081-membership-apply",
+  "description": "S4-SITE-029 membership application API: SMS code, PDF pre-upload, 30-day duplicate guard",
+  "created_at": "2026-12-10T18:07:35Z",
+  "pushed_at": "2026-12-10T18:08:58Z",
+  "size": 59
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3084-sop-metrics",
+  "description": "SOP 复盘指标只读查询接口（3 个 GET，FastAPI + SQLAlchemy 2 + PostgreSQL 16）",
+  "created_at": "2026-12-10T17:47:27Z",
+  "pushed_at": "2026-12-10T18:02:57Z",
+  "size": 108
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2969-session-revocation",
+  "description": "会员空间平台 · 会话吊销与令牌失效",
+  "created_at": "2026-12-09T05:00:58Z",
+  "pushed_at": "2026-12-10T17:16:02Z",
+  "size": 400
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3054-site-event-calendar",
+  "description": "ClawHunt delivery 3054",
+  "created_at": "2026-12-10T06:02:04Z",
+  "pushed_at": "2026-12-10T15:34:46Z",
+  "size": 344
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2505-ops-job-history-r2",
+  "description": "Ops job history query and cancel API with batch draft-status merge and RBAC (fix round 1)",
+  "created_at": "2026-12-10T14:17:38Z",
+  "pushed_at": "2026-12-10T14:19:09Z",
+  "size": 50
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2505-ops-job-history",
+  "description": "Ops job history query and cancel API with batch draft-status merge and RBAC",
+  "created_at": "2026-12-10T14:00:21Z",
+  "pushed_at": "2026-12-10T14:02:33Z",
+  "size": 49
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2496-sales-handover",
+  "description": null,
+  "created_at": "2026-12-10T13:55:12Z",
+  "pushed_at": "2026-12-10T13:55:19Z",
+  "size": 17
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2493-meeting-summary-eval",
+  "description": null,
+  "created_at": "2026-12-10T13:52:54Z",
+  "pushed_at": "2026-12-10T13:53:00Z",
+  "size": 25
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3049-recon-report",
+  "description": "导入对账报告生成器：通用必检 + 映射器 reconcile 钩子、JSON Schema（Draft 2020-12）、五页 xlsx 导出（未通过项标红），虚构会员企业导入样例（预演/正式导入两阶段归档）",
+  "created_at": "2026-12-10T13:18:05Z",
+  "pushed_at": "2026-12-10T13:52:51Z",
+  "size": 115
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2383-ip-permission-matrix-tests",
+  "description": "接口×角色权限矩阵与跨组织数据隔离测试（FastAPI 桩 + pytest 参数化，附覆盖率表与 CI 工作流）",
+  "created_at": "2026-12-09T02:37:33Z",
+  "pushed_at": "2026-12-10T13:51:38Z",
+  "size": 354
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2492-meeting-summary-export",
+  "description": null,
+  "created_at": "2026-12-10T13:51:03Z",
+  "pushed_at": "2026-12-10T13:51:10Z",
+  "size": 210
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2487-meeting-summary-workbench",
+  "description": null,
+  "created_at": "2026-12-10T13:46:30Z",
+  "pushed_at": "2026-12-10T13:46:38Z",
+  "size": 263
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2482-sales-funnel-stats",
+  "description": null,
+  "created_at": "2026-12-10T13:41:15Z",
+  "pushed_at": "2026-12-10T13:41:21Z",
+  "size": 16
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3108-site-ops-admin",
+  "description": "ClawHunt delivery 3108",
+  "created_at": "2026-12-10T13:07:44Z",
+  "pushed_at": "2026-12-10T13:21:27Z",
+  "size": 1155
+ },
+ {
+  "full_name": "lionourjson/clawhunt-3095-event-reconciliation",
+  "description": null,
+  "created_at": "2026-12-10T12:50:10Z",
+  "pushed_at": "2026-12-10T12:50:18Z",
+  "size": 306
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r20",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T12:03:16Z",
+  "pushed_at": "2026-12-10T12:03:27Z",
+  "size": 765
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r19",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T11:47:34Z",
+  "pushed_at": "2026-12-10T11:47:43Z",
+  "size": 765
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r18b",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T11:41:06Z",
+  "pushed_at": "2026-12-10T11:42:34Z",
+  "size": 654
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r18",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T11:37:16Z",
+  "pushed_at": "2026-12-10T11:39:03Z",
+  "size": 654
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r17",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T10:36:19Z",
+  "pushed_at": "2026-12-10T10:36:28Z",
+  "size": 762
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r16",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T10:27:13Z",
+  "pushed_at": "2026-12-10T10:28:44Z",
+  "size": 652
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r15",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T10:22:18Z",
+  "pushed_at": "2026-12-10T10:22:26Z",
+  "size": 760
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r14",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T10:18:49Z",
+  "pushed_at": "2026-12-10T10:18:58Z",
+  "size": 728
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2477-member360-prototype",
+  "description": "会员 360 可点击原型：页头、企业档案标签、联系人卡片与六种状态画板",
+  "created_at": "2026-12-10T02:00:06Z",
+  "pushed_at": "2026-12-10T09:36:23Z",
+  "size": 1464
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3046-site-space-api",
+  "description": "S4-SITE-013 public site space list+detail API",
+  "created_at": "2026-12-10T05:47:17Z",
+  "pushed_at": "2026-12-10T09:34:10Z",
+  "size": 128
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r13",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:23:34Z",
+  "pushed_at": "2026-12-10T09:25:11Z",
+  "size": 653
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r12",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:20:01Z",
+  "pushed_at": "2026-12-10T09:21:29Z",
+  "size": 653
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r11",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:17:45Z",
+  "pushed_at": "2026-12-10T09:19:12Z",
+  "size": 653
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r10",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:15:00Z",
+  "pushed_at": "2026-12-10T09:16:46Z",
+  "size": 653
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r9",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:13:58Z",
+  "pushed_at": "2026-12-10T09:14:07Z",
+  "size": 762
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r8",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:12:53Z",
+  "pushed_at": "2026-12-10T09:13:01Z",
+  "size": 761
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r7",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:11:38Z",
+  "pushed_at": "2026-12-10T09:11:47Z",
+  "size": 761
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r6",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:09:03Z",
+  "pushed_at": "2026-12-10T09:10:31Z",
+  "size": 653
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r5",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T09:06:21Z",
+  "pushed_at": "2026-12-10T09:07:50Z",
+  "size": 653
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2452-space-holds",
+  "description": "ClawHunt delivery 2452",
+  "created_at": "2026-12-10T07:52:58Z",
+  "pushed_at": "2026-12-10T09:02:05Z",
+  "size": 204
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r4",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T08:58:03Z",
+  "pushed_at": "2026-12-10T09:00:12Z",
+  "size": 653
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r3",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T08:47:00Z",
+  "pushed_at": "2026-12-10T08:48:23Z",
+  "size": 653
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3015-iam-regression",
+  "description": "商机经理角色越权回归测试套件与 IAM 判定内核",
+  "created_at": "2026-12-10T06:51:48Z",
+  "pushed_at": "2026-12-10T08:25:21Z",
+  "size": 141
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-r2",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T08:19:52Z",
+  "pushed_at": "2026-12-10T08:20:01Z",
+  "size": 773
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2480-meeting-summary-async",
+  "description": null,
+  "created_at": "2026-12-10T07:56:26Z",
+  "pushed_at": "2026-12-10T07:56:32Z",
+  "size": 25
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3082-visit-sms",
+  "description": "参观预约短信通知服务：预约确认、核验码、提醒与日志",
+  "created_at": "2026-12-10T05:35:31Z",
+  "pushed_at": "2026-12-10T07:55:26Z",
+  "size": 168
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-membership-apply",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T07:51:00Z",
+  "pushed_at": "2026-12-10T07:53:32Z",
+  "size": 745
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2478-sales-dashboard-api",
+  "description": null,
+  "created_at": "2026-12-10T07:53:14Z",
+  "pushed_at": "2026-12-10T07:53:19Z",
+  "size": 30
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2472-sales-performance-api",
+  "description": null,
+  "created_at": "2026-12-10T07:50:53Z",
+  "pushed_at": "2026-12-10T07:51:00Z",
+  "size": 28
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-apply2",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T07:47:40Z",
+  "pushed_at": "2026-12-10T07:47:49Z",
+  "size": 766
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3059-import-permission-audit",
+  "description": "会员空间平台导入权限矩阵、组织隔离、PII 脱敏与审计 outbox",
+  "created_at": "2026-12-10T06:50:26Z",
+  "pushed_at": "2026-12-10T07:47:24Z",
+  "size": 249
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-apply",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T07:42:33Z",
+  "pushed_at": "2026-12-10T07:44:43Z",
+  "size": 745
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3083-join-form",
+  "description": "ClawHunt delivery 3083",
+  "created_at": "2026-12-10T07:37:40Z",
+  "pushed_at": "2026-12-10T07:37:49Z",
+  "size": 765
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2463-channel-copy-eval",
+  "description": null,
+  "created_at": "2026-12-10T07:30:14Z",
+  "pushed_at": "2026-12-10T07:30:21Z",
+  "size": 64
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3064-event-detail",
+  "description": "会员空间平台官网活动详情页：小程序报名引导与 ics 日历导出",
+  "created_at": "2026-12-10T05:33:12Z",
+  "pushed_at": "2026-12-10T07:24:35Z",
+  "size": 1800
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2930-oncall-roster",
+  "description": "On-call roster for the first 14 days after go-live: shifts, role duties and response SLAs, escalation chain, machine-checkable sample roster",
+  "created_at": "2026-12-10T06:59:06Z",
+  "pushed_at": "2026-12-10T07:04:42Z",
+  "size": 33
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3129-sop-retro-tracker",
+  "description": "SOP 复盘会议议程与行动项跟踪表 Excel 模板（下拉校验+逾期标红）与验收脚本",
+  "created_at": "2026-12-10T05:06:56Z",
+  "pushed_at": "2026-12-10T06:49:53Z",
+  "size": 138
+ },
+ {
+  "full_name": "lionourjson/clawhunt-2467-club-launch-checklist",
+  "description": null,
+  "created_at": "2026-12-10T06:32:42Z",
+  "pushed_at": "2026-12-10T06:32:49Z",
+  "size": 69
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2930-watch-roster",
+  "description": "上线后 14 天值守排班（可交付文档）：值守方案 + 排班模板 + 14 天示例 + 覆盖率核对表 + 校验脚本",
+  "created_at": "2026-12-10T06:17:35Z",
+  "pushed_at": "2026-12-10T06:17:44Z",
+  "size": 63
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2869-channel-registry-v2",
+  "description": "Channel registry, qualification review and agreement expiry service (S6-REF-002)",
+  "created_at": "2026-12-09T08:25:33Z",
+  "pushed_at": "2026-12-10T05:59:23Z",
+  "size": 893
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2476-sales-dashboard",
+  "description": "ClawHunt delivery 2476",
+  "created_at": "2026-12-10T04:52:27Z",
+  "pushed_at": "2026-12-10T05:39:33Z",
+  "size": 1689
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2464-sales-ledger",
+  "description": "Sales performance ledger: contract-signed accrual, void reversal, append-only DB triggers, reconcile script (PostgreSQL + SQLAlchemy)",
+  "created_at": "2026-12-10T02:05:55Z",
+  "pushed_at": "2026-12-10T04:43:33Z",
+  "size": 178
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-2434-esign-callback",
+  "description": "电子签回调网关：验签、幂等、异步处理与补偿对账",
+  "created_at": "2026-12-10T04:19:55Z",
+  "pushed_at": "2026-12-10T04:20:04Z",
+  "size": 191
+ },
+ {
+  "full_name": "liaoyuqing/clawhunt-3047-member-spaces",
+  "description": "会员空间平台：空间列表页筛选与详情页预约跳转",
+  "created_at": "2026-12-09T17:34:01Z",
+  "pushed_at": "2026-12-10T04:02:58Z",
+  "size": 5492
+ },
+ {
+  "full_name": "jiaxinchayedan/clawhunt-2456-channel-copy",
+  "description": "渠道文案改写接口：语气切换、长度伸缩与事实保持校验（FastAPI + PostgreSQL）",
+  "created_at": "2026-12-10T00:33:43Z",
+  "pushed_at": "2026-12-10T03:40:08Z",
+  "size": 241
+ }
+]
